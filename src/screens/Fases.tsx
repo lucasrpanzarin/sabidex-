@@ -118,7 +118,7 @@ export function Fim({ cap, r, titulo, placar, detalhe, aprovado = true, onDeNovo
           : aprovado
             ? <button className="btn btn-amarelo btn-bloco" onClick={jogar}>{proximaFase(r.estado.feitas) ? 'Próxima fase' : 'Continuar'}</button>
             : <button className="btn btn-amarelo btn-bloco" onClick={onDeNovo}>Tentar de novo</button>}
-        <button className="btn btn-escuro btn-bloco" onClick={() => ir('mundo', cap.id)}>Ver a unidade {cap.numero}</button>
+        <button className="btn btn-escuro btn-bloco" onClick={() => ir('mundo', cap.id)}>{cap.rotulo ? 'Ver a unidade' : `Ver a unidade ${cap.numero}`}</button>
         {aprovado && <button className="btn btn-escuro btn-bloco" onClick={onDeNovo}>Jogar de novo</button>}
       </div>
     </main>

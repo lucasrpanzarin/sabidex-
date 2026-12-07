@@ -10,7 +10,7 @@ import { CartaView } from '../components/CartaView';
 import { Icone } from '../components/Icone';
 import { useSemMenu } from '../components/Nav';
 import { Moeda } from '../components/Loja';
-import { capituloPorId, capitulos, materiasDe } from '../data';
+import { capituloPorId, capitulos, materiasDe, nomeUnidade } from '../data';
 import { api, sincronizar, useConta, verPropostas } from '../lib/conta';
 import { FIGURINHAS, figurinhaPorId, type Figurinha } from '../lib/figurinhas';
 import { embaralhar, hoje, nivel, premiar } from '../lib/jogo';
@@ -40,10 +40,10 @@ interface Colega { id: string; apelido: string; cor: string; online?: number }
 /** O que vai cair no duelo: matéria, unidade ('' = todas que os dois estudaram) e o jogo. */
 interface Escolha { materia: string; mundo: string; modo: ModoDuelo }
 
-const nomeUnidade = (id: string) => { const c = capituloPorId(id); return c ? `Unidade ${c.numero}` : 'Unidade'; };
+const nomeUnidadeId = (id: string) => { const c = capituloPorId(id); return c ? nomeUnidade(c) : 'Unidade'; };
 /** "Matemática · Unidade 9 · Contra o relógio" (aparece no convite, na lista e no jogo). */
 const rotuloDuelo = (d: Pick<DueloApi, 'materia' | 'mundo' | 'modo'>) =>
-  (d.materia ? [d.materia, d.mundo ? nomeUnidade(d.mundo) : 'Todas as unidades', NOME_MODO[d.modo]] : ['Várias matérias', NOME_MODO[d.modo]]).join(' · ');
+  (d.materia ? [d.materia, d.mundo ? nomeUnidadeId(d.mundo) : 'Todas as unidades', NOME_MODO[d.modo]] : ['Várias matérias', NOME_MODO[d.modo]]).join(' · ');
 
 /** Cria o desafio no servidor (quem desafia joga primeiro). */
 async function criarDuelo(para: string, carta: string, e: Escolha) {
@@ -347,7 +347,7 @@ function EscolherJogo({ colega, aoVoltar, aoEscolher }: { colega: Colega; aoVolt
         <section className="coluna" style={{ gap: 8 }} aria-label="Unidade">
           <h2 className="display h3">Unidade</h2>
           {daMateria.length > 1 && <Opcao marcada={mundo === ''} aoTocar={() => setMundo('')} titulo="Todas que vocês estudaram" />}
-          {daMateria.map((u) => <Opcao key={u.id} marcada={mundo === u.id || daMateria.length === 1} aoTocar={() => setMundo(u.id)} titulo={`Unidade ${u.numero}`} texto={u.titulo} />)}
+          {daMateria.map((u) => <Opcao key={u.id} marcada={mundo === u.id || daMateria.length === 1} aoTocar={() => setMundo(u.id)} titulo={nomeUnidade(u)} texto={u.titulo} />)}
         </section>
       )}
       {materia && (

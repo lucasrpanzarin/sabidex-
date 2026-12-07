@@ -9,7 +9,7 @@ import { ir } from '../lib/rota';
 import { botaoGoogle, entrarApple, lerConfig, type ConfigServidor } from '../lib/social';
 import { getEstado, progressoDe, temProgressoSolto } from '../lib/store';
 import { CORES } from './Inicio';
-import { capitulosDe, conteudoPorId } from '../data';
+import { capitulosDe, conteudoPorId, nomeUnidade } from '../data';
 import type { Capitulo } from '../data/tipos';
 import { hoje } from '../lib/jogo';
 import { diaMes, situacao, textoProva, type DatasProva } from '../lib/provas';
@@ -54,9 +54,9 @@ function DatasDasProvas({ token, rota, provas, aoMudar, ajuda, capitulos }: { to
         const t = textoProva(situacao(provas, c.id, dia));
         return (
           <label key={c.id} className="painel coluna" style={{ padding: 12, gap: 6 }}>
-            <span style={rotulo}>{c.materia} · Unidade {c.numero}: {c.titulo}</span>
+            <span style={rotulo}>{c.materia} · {nomeUnidade(c)}: {c.titulo}</span>
             <span className="linha" style={{ gap: 8 }}>
-              <input type="date" value={data} onChange={(ev) => void salvar(c.id, ev.target.value)} style={{ ...campo, flex: 1, padding: '8px 10px' }} aria-label={`Data da prova da unidade ${c.numero}`} />
+              <input type="date" value={data} onChange={(ev) => void salvar(c.id, ev.target.value)} style={{ ...campo, flex: 1, padding: '8px 10px' }} aria-label={`Data da prova: ${nomeUnidade(c)}`} />
               {data && <button type="button" className="btn btn-escuro" style={{ minHeight: 40, fontSize: 15 }} onClick={() => void salvar(c.id, '')}>Tirar</button>}
             </span>
             <span className="muted small">{data ? `${t} (${diaMes(data)})` : 'Sem data'}</span>

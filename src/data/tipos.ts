@@ -123,6 +123,11 @@ export interface Capitulo {
   id: string;
   materia: string;
   numero: number;
+  /**
+   * Como a unidade se chama na tela, no lugar de "Unidade <numero>" (Lucas, 07/12/2026: Português aparece como
+   * "Construindo conhecimentos"). Sem este campo, a tela mostra "Unidade <numero>".
+   */
+  rotulo?: string;
   titulo: string;
   subtitulo: string;
   /** Só em Matemática: as fases viram exemplo resolvido, treino de contas digitadas e prova de contas (veja `Matematica`). */

@@ -11,6 +11,7 @@ import { ciencias10 } from './ciencias10';
 import { ingles6 } from './ingles6';
 import { ingles7 } from './ingles7';
 import { ingles8 } from './ingles8';
+import { portugues1 } from './portugues1';
 
 /**
  * Matérias de cada turma (Lucas, 05/11/2026): cada turma estuda o livro dela.
@@ -21,7 +22,7 @@ import { ingles8 } from './ingles8';
 export interface Conteudo { id: string; nome: string; capitulos: Capitulo[] }
 
 export const conteudos: Conteudo[] = [
-  { id: 'educativa-4b', nome: 'Educativa · 4º ano B', capitulos: [historia9, historia10, matematica8, matematica9, matematica10, geografia9, geografia10, ciencias9, ciencias10, ingles6, ingles7, ingles8] },
+  { id: 'educativa-4b', nome: 'Educativa · 4º ano B', capitulos: [historia9, historia10, matematica8, matematica9, matematica10, geografia9, geografia10, ciencias9, ciencias10, ingles6, ingles7, ingles8, portugues1] },
 ];
 
 /** Todos os capítulos que existem (para conferências e para o servidor validar o progresso). */
@@ -36,6 +37,9 @@ export const capitulosDe = (id: string | null | undefined): Capitulo[] => conteu
 
 /** Matérias que já têm capítulos, na ordem em que aparecem. */
 export const materiasDe = (caps: Capitulo[]): string[] => [...new Set(caps.map((c) => c.materia))];
+
+/** Nome da unidade na tela: "Unidade 9" ou o `rotulo` do capítulo (ex.: "Construindo conhecimentos"). */
+export const nomeUnidade = (c: Pick<Capitulo, 'numero' | 'rotulo'>): string => c.rotulo ?? `Unidade ${c.numero}`;
 
 export function capituloPorId(id: string): Capitulo | undefined {
   return capitulos.find((c) => c.id === id);

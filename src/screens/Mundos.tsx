@@ -1,6 +1,6 @@
 import { Icone } from '../components/Icone';
 import { Pacote } from '../components/Pacote';
-import { capituloPorId } from '../data';
+import { capituloPorId, nomeUnidade } from '../data';
 import { EXTRA_INFO, FASES, FASE_INFO, chave, chaveExtra, estrelasDe, estrelasDoMundo, extrasDo, extrasLiberados, hoje, infoFase, liberada } from '../lib/jogo';
 import { useConta, useEstudo } from '../lib/conta';
 import { diaMes, ordenarCapitulos, situacao } from '../lib/provas';
@@ -31,7 +31,7 @@ export function Mundos({ materia }: { materia?: string }) {
     return (
       <button key={c.id} className="painel-destaque" onClick={() => ir('mundo', c.id)} style={{ textAlign: 'left', color: 'inherit' }}>
         <span className="linha" style={{ justifyContent: 'space-between', gap: 8 }}>
-          <span className="eyebrow" style={{ color: n === 5 ? 'var(--t-green)' : 'var(--t-yellow)' }}>{daMateria === capitulos && materias.length > 1 ? `${c.materia} · ` : ''}Unidade {c.numero}{n === 5 ? ' · completa' : ''}</span>
+          <span className="eyebrow" style={{ color: n === 5 ? 'var(--t-green)' : 'var(--t-yellow)' }}>{daMateria === capitulos && materias.length > 1 ? `${c.materia} · ` : ''}{nomeUnidade(c)}{n === 5 ? ' · completa' : ''}</span>
           {eProximo && s.tipo !== 'chegando' ? <span className="selo-agora chamar">{n === 0 ? 'Comece aqui' : 'Continue aqui'}</span> : <SeloProva s={s} />}
         </span>
         <span className="display" style={{ fontSize: 24, display: 'block', marginTop: 2 }}>{c.titulo}</span>
@@ -88,7 +88,7 @@ export function Mundo({ id }: { id: string }) {
       <div className="coluna" style={{ gap: 2 }}>
         <button className="voltar voltar-topo" onClick={() => voltarTela('mundos', cap.materia)}><Icone nome="voltar" tamanho={18} espessura={3} />Voltar</button>
         <div className="linha" style={{ justifyContent: 'space-between', gap: 8 }}>
-          <div className="eyebrow">Unidade {cap.numero}</div>
+          <div className="eyebrow">{nomeUnidade(cap)}</div>
           <SeloProva s={situacao(conta?.provas, cap.id, hoje())} />
         </div>
         <h1 className="display h1">{cap.titulo}</h1>

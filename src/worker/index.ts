@@ -2,7 +2,7 @@
 // Roda na Cloudflare (Worker + banco D1). Tudo fora de /api/* é o app (arquivos estáticos).
 
 import { Hono, type Context } from 'hono';
-import { capitulos, capitulosDe, conteudoPorId, conteudos } from '../data';
+import { capitulos, capitulosDe, conteudoPorId, conteudos, nomeUnidade } from '../data';
 import { EXTRA_INFO, FASES, POR_PACOTE, chave, chaveExtra, extrasDo, infoFase } from '../lib/jogo';
 import { resumirUso, type CapituloUso } from '../shared/uso';
 import { idEvolucao, itemPorId, migrarFormas, podeEvoluir, premiosLivres, PRECO_EVOLUCAO, protegido, refCompra } from '../lib/loja';
@@ -1185,7 +1185,7 @@ app.post('/adulto/dono/turmas/:id/conteudo', async (c) => {
 // "Como usam" (Lucas, 05/11/2026): só números somados, com o que o servidor já guarda. Nunca diz quem é quem.
 const CAPITULOS_USO: CapituloUso[] = capitulos.map((c) => ({
   id: c.id,
-  nome: `${c.materia} · Cap. ${c.numero}: ${c.titulo}`,
+  nome: `${c.materia} · ${nomeUnidade(c)}: ${c.titulo}`,
   itens: [
     ...FASES.map((f) => ({ chave: chave(c.id, f), nome: infoFase(f, c).titulo, nota: f === 'prova' ? c.id : chave(c.id, f) })),
     ...extrasDo(c).map((x) => ({ chave: chaveExtra(c.id, x), nome: `${EXTRA_INFO[x].titulo} (extra)`, nota: chaveExtra(c.id, x) })),

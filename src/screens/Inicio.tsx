@@ -1,3 +1,4 @@
+import { nomeUnidade } from '../data';
 import { InstalarApp } from '../components/InstalarApp';
 import { PACOTE_BOAS_VINDAS } from '../shared/sync';
 import { useState } from 'react';
@@ -273,7 +274,7 @@ export function Inicio() {
             <span className="eyebrow" style={{ color: 'var(--t-yellow)' }}>Continuar · {prox.cap.materia}</span>
             {provaProx && <SeloProva s={provaProx} />}
           </span>
-          <span className="display" style={{ fontSize: 26, display: 'block', marginTop: 4 }}>Unidade {prox.cap.numero} · {prox.cap.titulo}</span>
+          <span className="display" style={{ fontSize: 26, display: 'block', marginTop: 4 }}>{nomeUnidade(prox.cap)} · {prox.cap.titulo}</span>
           <span className="muted small" style={{ display: 'block' }}>Próxima: {infoFase(prox.fase, prox.cap).titulo}</span>
           <span className="linha" style={{ marginTop: 12 }}>
             <span style={{ flex: 1, display: 'flex', gap: 6 }} aria-label={`${feitasCap} de 5 fases`}>
@@ -314,7 +315,7 @@ function Materias({ resumo, cores, brilhoDesafio }: { resumo: ResumoMateria[]; c
         const texto = r.situacao === 'nova'
           ? `${r.unidades} ${r.unidades === 1 ? 'unidade' : 'unidades'} para começar`
           : r.situacao === 'unidade-nova' && r.unidadeNova
-            ? `Chegou a Unidade ${r.unidadeNova.numero}!`
+            ? r.unidadeNova.rotulo ? `Chegou: ${r.unidadeNova.titulo}!` : `Chegou a ${nomeUnidade(r.unidadeNova)}!`
             : !terminou ? `Falta${r.faltam > 1 ? 'm' : ''} ${r.faltam} ${r.faltam > 1 ? 'fases' : 'fase'}` : 'Todas as fases feitas';
         return (
           <div key={r.materia} className="painel coluna" style={{ gap: 8, padding: 12, borderColor: cor, ...(r.situacao === 'feito' ? { boxShadow: 'none' } : {}) }}>

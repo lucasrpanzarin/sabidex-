@@ -1,6 +1,7 @@
 // Desafio do dia (Lucas, 12/11/2026): 10 perguntas misturadas das unidades já começadas de uma matéria.
 // Nota 7 ou mais dá 1 pacote por matéria por dia. Uma chance por pergunta, como em todos os jogos.
 
+import { nomeUnidade } from '../data';
 import { useEffect, useState } from 'react';
 import { Ara } from '../components/Ara';
 import { Icone } from '../components/Icone';
@@ -142,7 +143,7 @@ export function Desafio({ materia }: { materia: string }) {
         {inicio.voltou && i === inicio.i && <div className="small" style={{ fontWeight: 800, color: 'var(--t-green)' }}>Você continuou de onde parou!</div>}
       </div>
       <div className="barra barra-rosa"><div style={{ width: `${(i / itens.length) * 100}%` }} /></div>
-      <div className="eyebrow" style={{ color: 'var(--muted)' }}>Unidade {it.cap.numero} · {it.cap.titulo}</div>
+      <div className="eyebrow" style={{ color: 'var(--muted)' }}>{nomeUnidade(it.cap)} · {it.cap.titulo}</div>
 
       {it.tipo === 'conta' ? (
         <Pergunta key={i} conta={it.q} rotuloProxima={rotulo} onResposta={(ok) => registrar(ok)} onProxima={proxima} />
