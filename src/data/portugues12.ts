@@ -255,7 +255,7 @@ export const portugues12: Capitulo = {
     },
     {
       "palavra": "Ora!",
-      "significado": "Interjeição de irritação, escrita sem h"
+      "significado": "Mostra irritação; escrita sem h"
     },
     {
       "palavra": "Hora",
@@ -288,26 +288,21 @@ export const portugues12: Capitulo = {
     {
       "ano": "3º",
       "ordem": 3,
-      "fato": "Pensem em cores e imagens"
+      "fato": "Pensem em cores, imagens e um personagem"
     },
     {
       "ano": "4º",
       "ordem": 4,
-      "fato": "Escolham ou criem um personagem"
+      "fato": "Planejem como será o anúncio"
     },
     {
       "ano": "5º",
       "ordem": 5,
-      "fato": "Planejem como será o anúncio"
+      "fato": "Criem no computador ou na cartolina"
     },
     {
       "ano": "6º",
       "ordem": 6,
-      "fato": "Criem no computador ou na cartolina"
-    },
-    {
-      "ano": "7º",
-      "ordem": 7,
       "fato": "Organizem uma exposição"
     }
   ],
@@ -443,7 +438,7 @@ export const portugues12: Capitulo = {
       "explicacao": "Usam a verbal (palavras) e a não verbal (imagens e cores)."
     },
     {
-      "frase": "Usamos SÇ antes das vogais e e i.",
+      "frase": "Usamos SÇ antes das letras \"e\" e \"i\".",
       "verdadeira": false,
       "explicacao": "SÇ vem antes de a e o: cresça, cresço. SC vem antes de e e i."
     },
@@ -508,7 +503,7 @@ export const portugues12: Capitulo = {
       "explicacao": "Aparecem na internet, no rádio, na TV, em revistas, jornais e outdoors."
     },
     {
-      "frase": "Sabiá, dominó e armazém levam acento porque são oxítonas.",
+      "frase": "Sabiá, dominó e armazém levam acento porque são oxítonas terminadas em a, o e em.",
       "verdadeira": true,
       "explicacao": "Isso! Oxítonas em a, o e em são acentuadas."
     },
@@ -745,7 +740,7 @@ export const portugues12: Capitulo = {
       ]
     },
     {
-      "frase": "Usamos SC antes da vogal e e da vogal ___.",
+      "frase": "Usamos SC antes da letra \"e\", como em cresce, e antes da letra ___, como em cresci.",
       "resposta": "i",
       "distratores": [
         "a",
@@ -759,7 +754,7 @@ export const portugues12: Capitulo = {
       "distratores": [
         "paroxítonas",
         "proparoxítonas",
-        "monossílabas"
+        "dissílabas"
       ]
     },
     {
@@ -1042,7 +1037,7 @@ export const portugues12: Capitulo = {
       ]
     },
     {
-      "frase": "Com acento, \"ca\" (de \"vem cá\") se escreve ___.",
+      "frase": "Monossílabo tônico terminado em a leva acento: \"ca\" se escreve ___.",
       "resposta": "cá",
       "distratores": [
         "câ",
@@ -1351,7 +1346,7 @@ export const portugues12: Capitulo = {
         {
           "nome": "Leva acento",
           "itens": [
-            "ceu",
+            "ninguem",
             "forum",
             "jacaranda",
             "acola"

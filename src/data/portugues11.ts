@@ -361,9 +361,9 @@ export const portugues11: Capitulo = {
       "explicacao": "Certo! O poema repete o jeito da parlenda: um, depois dois, muito mais."
     },
     {
-      "frase": "Quem está, está \"a\" algum lugar.",
+      "frase": "Dizemos que a coragem está \"a\" algum lugar.",
       "verdadeira": false,
-      "explicacao": "Quem está, está em algum lugar. Quem vai, vai a algum lugar."
+      "explicacao": "A coragem está em algum lugar. Quem vai, vai a algum lugar."
     },
     {
       "frase": "Em vez de \"com cuidado e com coragem\", podemos escrever \"com cuidado e coragem\".",
@@ -376,7 +376,7 @@ export const portugues11: Capitulo = {
       "explicacao": "Apressada é adjetivo, e o muito indica intensidade."
     },
     {
-      "frase": "O poema concreto tem efeitos gráficos, sonoros e semânticos e aspectos geométricos.",
+      "frase": "O poema concreto tem efeitos gráficos, sonoros e semânticos, isto é, de desenho, som e sentido.",
       "verdadeira": true,
       "explicacao": "Isso! É uma poesia visual, de desenho, som e sentido."
     },
@@ -551,14 +551,14 @@ export const portugues11: Capitulo = {
       "distratores": [
         "tranquilo",
         "tranquilidade",
-        "tranquilos"
+        "rapidamente"
       ]
     },
     {
       "frase": "Troque por um advérbio: Eles escolheram com sabedoria. Eles escolheram ___.",
       "resposta": "sabiamente",
       "distratores": [
-        "sábios",
+        "bobamente",
         "sabedoria",
         "sábio"
       ]
@@ -567,7 +567,7 @@ export const portugues11: Capitulo = {
       "frase": "Troque por um advérbio: Nós lutamos com coragem. Nós lutamos ___.",
       "resposta": "corajosamente",
       "distratores": [
-        "corajosos",
+        "medrosamente",
         "coragem",
         "corajosa"
       ]
@@ -578,7 +578,7 @@ export const portugues11: Capitulo = {
       "distratores": [
         "paciente",
         "paciência",
-        "pacientes"
+        "apressadamente"
       ]
     },
     {
@@ -587,38 +587,38 @@ export const portugues11: Capitulo = {
       "distratores": [
         "atento",
         "atenção",
-        "atenta"
+        "distraidamente"
       ]
     },
     {
-      "frase": "Sem repetir o -mente: a criança anda enérgica e ___.",
-      "resposta": "alegremente",
+      "frase": "Sem repetir o -mente: a criança anda ___ e alegremente.",
+      "resposta": "enérgica",
       "distratores": [
-        "alegria",
-        "alegrias",
-        "alegrar"
+        "energicamente",
+        "enérgico",
+        "energia"
       ]
     },
     {
-      "frase": "Sem repetir o -mente: Júlia respondeu educada e ___.",
-      "resposta": "respeitosamente",
+      "frase": "Sem repetir o -mente: Júlia respondeu ___ e respeitosamente.",
+      "resposta": "educada",
       "distratores": [
-        "respeito",
-        "respeitar",
-        "respeitos"
+        "educadamente",
+        "educado",
+        "educação"
       ]
     },
     {
-      "frase": "Sem repetir o -mente: ele dirigiu atenta e ___.",
-      "resposta": "cuidadosamente",
+      "frase": "Sem repetir o -mente: ele dirigiu ___ e cuidadosamente.",
+      "resposta": "atenta",
       "distratores": [
-        "cuidado",
-        "cuidar",
-        "cuidados"
+        "atentamente",
+        "atento",
+        "atenção"
       ]
     },
     {
-      "frase": "Na manchete, \"sem perceber\" é uma locução adverbial de ___.",
+      "frase": "Em \"Brasileiros usam ferramentas sem perceber\", a locução \"sem perceber\" é de ___.",
       "resposta": "modo",
       "distratores": [
         "tempo",
@@ -627,16 +627,16 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "Os advérbios não sofrem flexão de gênero ou de ___.",
+      "frase": "Flexão de ___ é ter singular e plural.",
       "resposta": "número",
       "distratores": [
-        "tempo",
-        "lugar",
-        "modo"
+        "gênero",
+        "modo",
+        "tempo"
       ]
     },
     {
-      "frase": "Em \"Você joga bem demais!\", a palavra \"demais\" se liga a outro ___.",
+      "frase": "Em \"Você joga bem demais!\", a palavra \"demais\" se liga a um ___.",
       "resposta": "advérbio",
       "distratores": [
         "adjetivo",
@@ -654,7 +654,7 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "Em \"Ela canta muito bem\", o advérbio de intensidade \"muito\" se liga a outro ___.",
+      "frase": "Em \"Ela canta muito bem\", o advérbio de intensidade \"muito\" se liga a um ___.",
       "resposta": "advérbio",
       "distratores": [
         "adjetivo",
@@ -848,10 +848,10 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "pergunta": "A palavra destacada se liga a um verbo, um advérbio ou um adjetivo?",
+      "pergunta": "A palavra destacada é um advérbio. A que palavra ela se liga?",
       "grupos": [
         {
-          "nome": "Verbo",
+          "nome": "Ao verbo",
           "itens": [
             "Ela estudou MUITO.",
             "Meu avô ouve POUCO.",
@@ -859,7 +859,7 @@ export const portugues11: Capitulo = {
           ]
         },
         {
-          "nome": "Advérbio",
+          "nome": "A outro advérbio",
           "itens": [
             "Ela canta MUITO bem.",
             "O ator representa MUITO bem.",
@@ -867,7 +867,7 @@ export const portugues11: Capitulo = {
           ]
         },
         {
-          "nome": "Adjetivo",
+          "nome": "Ao adjetivo",
           "itens": [
             "A garota, MUITO apressada",
             "A menina, MUITO triste",
@@ -939,7 +939,7 @@ export const portugues11: Capitulo = {
     },
     {
       "causa": "\"Com sabedoria\" tem duas palavras e a função de um advérbio.",
-      "consequencia": "\"Com sabedoria\" é uma locução adverbial."
+      "consequencia": "Por isso, é uma locução adverbial, e não um advérbio."
     },
     {
       "causa": "Levar é um verbo de movimento: quem leva, leva a algum lugar.",
