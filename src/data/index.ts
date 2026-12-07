@@ -12,6 +12,7 @@ import { ingles6 } from './ingles6';
 import { ingles7 } from './ingles7';
 import { ingles8 } from './ingles8';
 import { portugues11 } from './portugues11';
+import { portugues12 } from './portugues12';
 
 /**
  * Matérias de cada turma (Lucas, 05/11/2026): cada turma estuda o livro dela.
@@ -22,7 +23,7 @@ import { portugues11 } from './portugues11';
 export interface Conteudo { id: string; nome: string; capitulos: Capitulo[] }
 
 export const conteudos: Conteudo[] = [
-  { id: 'educativa-4b', nome: 'Educativa · 4º ano B', capitulos: [historia9, historia10, matematica8, matematica9, matematica10, geografia9, geografia10, ciencias9, ciencias10, ingles6, ingles7, ingles8, portugues11] },
+  { id: 'educativa-4b', nome: 'Educativa · 4º ano B', capitulos: [historia9, historia10, matematica8, matematica9, matematica10, geografia9, geografia10, ciencias9, ciencias10, ingles6, ingles7, ingles8, portugues11, portugues12] },
 ];
 
 /** Todos os capítulos que existem (para conferências e para o servidor validar o progresso). */
