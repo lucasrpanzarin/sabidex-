@@ -3,10 +3,10 @@ import type { Capitulo } from "./tipos";
 // Conteúdo do livro de Português do 4º ano, p. 152–171 (advérbios, locuções adverbiais, onde e aonde, poema concreto).
 // Faltaram as fotos das páginas 156, 166, 167 e do começo da unidade: o Lucas pediu para montar assim mesmo (07/12/2026).
 // Na tela aparece "Construindo conhecimentos" no lugar de "Unidade" (campo rotulo; Lucas, 07/12/2026).
-// Transcrição em livro/portugues-1/paginas.md; de onde veio cada item em livro/portugues-1/fontes.md.
-export const portugues1: Capitulo = {
-  "id": "portugues-1",
-  "numero": 1,
+// Transcrição em livro/portugues-11/paginas.md; de onde veio cada item em livro/portugues-11/fontes.md.
+export const portugues11: Capitulo = {
+  "id": "portugues-11",
+  "numero": 11,
   "rotulo": "Construindo conhecimentos",
   "titulo": "Advérbios e poema concreto",
   "subtitulo": "advérbios, locuções adverbiais, onde e aonde",
