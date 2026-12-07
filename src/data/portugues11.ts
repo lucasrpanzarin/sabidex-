@@ -22,7 +22,8 @@ export const portugues11: Capitulo = {
         "Em \"Elefantes **não** gostam de caçadores\", a palavra **não** muda o sentido do verbo gostar. Ela indica **negação**.",
         "A palavra que modifica o sentido do verbo é chamada de **advérbio**.",
         "Os advérbios indicam as **circunstâncias**, isto é, as condições em que a ação acontece: \"Ele chora alto\", \"Ele chora lá\"."
-      ]
+      ],
+      "audio": "audio/portugues-11-0.mp3"
     },
     {
       "titulo": "Os tipos de advérbio (parte 1)",
@@ -32,7 +33,8 @@ export const portugues11: Capitulo = {
         "Advérbios de **negação**: não, nunca, jamais.",
         "Advérbios de **dúvida**: talvez, provavelmente.",
         "Advérbios de **lugar**: aqui, ali, acolá, atrás, dentro, fora, perto, longe, embaixo, junto."
-      ]
+      ],
+      "audio": "audio/portugues-11-1.mp3"
     },
     {
       "titulo": "Os tipos de advérbio (parte 2)",
@@ -41,7 +43,8 @@ export const portugues11: Capitulo = {
         "Advérbios de **tempo**: hoje, ontem, amanhã, agora, cedo, tarde, antes, depois, sempre, logo, já.",
         "Advérbios de **intensidade**: muito, pouco, bastante, demais, mais, menos, tão.",
         "Muitos advérbios de modo terminam em **-mente**, como felizmente e alegremente."
-      ]
+      ],
+      "audio": "audio/portugues-11-2.mp3"
     },
     {
       "titulo": "O advérbio não muda",
@@ -50,7 +53,8 @@ export const portugues11: Capitulo = {
         "Flexão de gênero é ter forma masculina e feminina. Flexão de número é ter singular e plural.",
         "Veja: \"Ele toca **bem** o violão\", \"Ela toca **bem** o violão\", \"Elas tocam **bem** o violão\".",
         "Também é assim com **muito**: \"O elefante come muito\" e \"A girafa come muito\". Nunca \"come muita\"."
-      ]
+      ],
+      "audio": "audio/portugues-11-3.mp3"
     },
     {
       "titulo": "Locução adverbial",
@@ -60,7 +64,8 @@ export const portugues11: Capitulo = {
         "Exemplos do livro: **com certeza**, **com educação**, **com cuidado**, **à tarde**, **de repente**.",
         "Em \"O elefante caminhava com sabedoria\", **com sabedoria** indica o modo. Numa palavra só: **sabiamente**.",
         "Dá para trocar a locução por um advérbio: \"agiu com gentileza\" vira \"agiu **gentilmente**\"."
-      ]
+      ],
+      "audio": "audio/portugues-11-4.mp3"
     },
     {
       "titulo": "Advérbio ou locução adverbial?",
@@ -70,7 +75,8 @@ export const portugues11: Capitulo = {
         "\"Bateu **repentinamente**\" e \"bateu **de repente**\" querem dizer a mesma coisa.",
         "Outros pares do livro: **certamente** e **com certeza**, **novamente** e **de novo**, **depressa** e **com pressa**.",
         "Na manchete \"Brasileiros usam ferramentas de inteligência artificial **sem perceber**\", a locução adverbial é **sem perceber**."
-      ]
+      ],
+      "audio": "audio/portugues-11-5.mp3"
     },
     {
       "titulo": "Advérbio de intensidade",
@@ -80,7 +86,8 @@ export const portugues11: Capitulo = {
         "Com **advérbio**: \"Ela canta muito bem\", \"Ela canta muito mal\".",
         "Com **adjetivo**: \"Ela é muito corajosa\", \"Ela é pouco corajosa\".",
         "Em \"A garota, muito apressada, esqueceu o estojo\", **muito** está ligado a **apressada**, que é um adjetivo."
-      ]
+      ],
+      "audio": "audio/portugues-11-6.mp3"
     },
     {
       "titulo": "Adjetivo ou advérbio?",
@@ -90,7 +97,8 @@ export const portugues11: Capitulo = {
         "\"O sinal bateu **forte**\": forte mostra como o sinal bateu, uma ação. Aqui é **advérbio**.",
         "\"Você é rápido **demais**\": demais se liga ao adjetivo rápido. É advérbio de intensidade.",
         "\"Você joga bem **demais**\": demais se liga ao advérbio bem. Também é advérbio de intensidade."
-      ]
+      ],
+      "audio": "audio/portugues-11-7.mp3"
     },
     {
       "titulo": "Sem repetir palavras",
@@ -99,7 +107,8 @@ export const portugues11: Capitulo = {
         "Dois advérbios seguidos terminados em **-mente** não precisam repetir o -mente.",
         "Em vez de \"cuidadosamente e corajosamente\", escrevemos \"**cuidadosa e corajosamente**\".",
         "As repetições podem prejudicar a **fluidez** do texto, isto é, deixam a leitura menos gostosa."
-      ]
+      ],
+      "audio": "audio/portugues-11-8.mp3"
     },
     {
       "titulo": "Onde e aonde",
@@ -109,7 +118,8 @@ export const portugues11: Capitulo = {
         "**Onde** e **aonde** são parecidas, mas não são iguais. São usadas em situações diferentes.",
         "**Aonde** é usado com verbos de **movimento**: \"Aonde vocês vão?\" Quem vai, vai **a** algum lugar.",
         "**Onde** é usado com verbos sem ideia de movimento: \"Onde está sua coragem?\" A coragem está **em** algum lugar."
-      ]
+      ],
+      "audio": "audio/portugues-11-9.mp3"
     },
     {
       "titulo": "A dica do \"para onde\"",
@@ -118,7 +128,8 @@ export const portugues11: Capitulo = {
         "Se funcionar, aonde está certo: \"Ele está na cidade aonde vamos\" vira \"para onde vamos\".",
         "Se não funcionar, use **onde**: \"Ele ainda está na cidade onde nasceu\".",
         "Resumo: **Aonde** ele vai? Para onde? **Onde** ele está? Em que lugar?"
-      ]
+      ],
+      "audio": "audio/portugues-11-10.mp3"
     },
     {
       "titulo": "Poema concreto",
@@ -128,7 +139,8 @@ export const portugues11: Capitulo = {
         "Tem **efeitos gráficos, sonoros e semânticos**, isto é, de desenho, de som e de sentido, e **aspectos geométricos**.",
         "No poema concreto, o **verso e a estrofe desaparecem**.",
         "Os **temas são diversos**: o poema concreto não fala só de sentimentos, como o amor."
-      ]
+      ],
+      "audio": "audio/portugues-11-11.mp3"
     },
     {
       "titulo": "Criando um poema concreto",
@@ -138,7 +150,8 @@ export const portugues11: Capitulo = {
         "Então, **desenhe com as palavras**: escreva curvado, em zigue-zague, em espiral ou na forma de um objeto.",
         "O importante é que as palavras e a forma conversem entre si.",
         "Por fim, **dê um título** ao poema e **compartilhe com a turma**, explicando o que você quis expressar."
-      ]
+      ],
+      "audio": "audio/portugues-11-12.mp3"
     }
   ],
   "pares": [

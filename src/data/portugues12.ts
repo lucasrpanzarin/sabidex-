@@ -22,7 +22,8 @@ export const portugues12: Capitulo = {
         "*Kung fu* é um estilo de arte marcial chinesa.",
         "Esse texto é um **anúncio publicitário**. Ele não é sobre um filme: é de uma empresa, a **Hortifruti**.",
         "O símbolo da empresa é uma **maçã**, que combina com o nome Hortifruti."
-      ]
+      ],
+      "audio": "audio/portugues-12-0.mp3"
     },
     {
       "titulo": "Intertextualidade",
@@ -32,7 +33,8 @@ export const portugues12: Capitulo = {
         "Quando um texto usa histórias, personagens ou frases que já existem, acontece a **intertextualidade**.",
         "A intertextualidade pode ser **implícita**, isto é, escondida, ou **explícita**, isto é, bem clara.",
         "Anúncios, filmes e músicas usam muito a intertextualidade para chamar a atenção."
-      ]
+      ],
+      "audio": "audio/portugues-12-1.mp3"
     },
     {
       "titulo": "Paródia e paráfrase",
@@ -42,7 +44,8 @@ export const portugues12: Capitulo = {
         "**Ironia** é dizer uma coisa querendo dizer outra, para brincar ou criticar.",
         "A **paráfrase** usa outras palavras para deixar mais clara a ideia do texto de origem.",
         "O \"Kung Fu Manga\" brinca com o filme do panda para falar de vida saudável."
-      ]
+      ],
+      "audio": "audio/portugues-12-2.mp3"
     },
     {
       "titulo": "Público-alvo, humor e slogan",
@@ -51,7 +54,8 @@ export const portugues12: Capitulo = {
         "O anúncio usa o **humor** para chamar a atenção: uma fruta vira lutadora de *kung fu*.",
         "**Slogan** é uma frase curta e marcante que resume a missão de uma marca.",
         "O slogan do anúncio é \"**Aqui a natureza é a estrela**\": a fruta é a estrela, como no cinema."
-      ]
+      ],
+      "audio": "audio/portugues-12-3.mp3"
     },
     {
       "titulo": "Interjeições",
@@ -61,7 +65,8 @@ export const portugues12: Capitulo = {
         "Em geral, a frase com interjeição termina com **ponto de exclamação** (!).",
         "Exemplos do livro: Ah!, Oh!, Viva!, Coragem!, Obrigado!, Socorro!, Tomara!, Puxa!, Opa!, Alô!",
         "Mais exemplos: Salve!, Upa!, Silêncio!, Psiu!, Bis!, Ufa!, Força!, Cuidado!"
-      ]
+      ],
+      "audio": "audio/portugues-12-4.mp3"
     },
     {
       "titulo": "Interjeições pelo Brasil",
@@ -70,7 +75,8 @@ export const portugues12: Capitulo = {
         "Quem alugava 5 ou mais diárias ganhava uma placa colecionável.",
         "Essas palavras têm algo em comum: são **interjeições** e terminam com ponto de exclamação.",
         "Cada uma é usada num lugar do Brasil: \"Uai!\" é bem mineira, \"Bah!\" é gaúcha e \"Oxente!\" é do Nordeste."
-      ]
+      ],
+      "audio": "audio/portugues-12-5.mp3"
     },
     {
       "titulo": "Cada interjeição, uma emoção",
@@ -80,7 +86,8 @@ export const portugues12: Capitulo = {
         "Para **saudação**, quando encontramos alguém: \"Oi!\", \"Olá!\", \"Salve!\".",
         "Para **aborrecimento**, como diante de uma comida de que não gostamos: \"Eca!\".",
         "Para pedir silêncio: \"**Psiu!**\". Para alívio: \"**Ufa!**\"."
-      ]
+      ],
+      "audio": "audio/portugues-12-6.mp3"
     },
     {
       "titulo": "Um sentido para cada situação",
@@ -89,7 +96,8 @@ export const portugues12: Capitulo = {
         "\"**Puxa!** Eu sou o último da fila!\" mostra **desapontamento**.",
         "\"**Puxa!** Sou o primeiro da fila!\" mostra **alegria**.",
         "\"**Opa**, que notícia boa!\" é alegria. \"**Opa**, cuidado por onde anda!\" é um aviso."
-      ]
+      ],
+      "audio": "audio/portugues-12-7.mp3"
     },
     {
       "titulo": "Ora ou hora? Ah ou há? Hum ou um?",
@@ -98,7 +106,8 @@ export const portugues12: Capitulo = {
         "**Ora!** é interjeição de irritação ou desapontamento. **Hora** é o período de 60 minutos.",
         "**Ah!** é interjeição de alegria, surpresa ou desapontamento. **Há** é o verbo **haver**: \"Há muita gente aqui\".",
         "**Hum!** é interjeição de surpresa, aprovação ou desconfiança. **Um** é numeral ou artigo: \"um videogame\"."
-      ]
+      ],
+      "audio": "audio/portugues-12-8.mp3"
     },
     {
       "titulo": "Acento agudo e acento circunflexo",
@@ -107,7 +116,8 @@ export const portugues12: Capitulo = {
         "O **acento agudo** (´) marca a sílaba tônica pronunciada de maneira **aberta**: café, fábrica, vovó.",
         "É o acento mais usado na língua portuguesa.",
         "O **acento circunflexo** (^) marca a sílaba tônica pronunciada de maneira **fechada**: você, lâmpada, vovô."
-      ]
+      ],
+      "audio": "audio/portugues-12-9.mp3"
     },
     {
       "titulo": "Oxítonas e monossílabos tônicos",
@@ -116,7 +126,8 @@ export const portugues12: Capitulo = {
         "As **oxítonas** terminadas em a/as, e/es, o/os e em/ens são acentuadas: sofá, café, mocotó, ninguém, parabéns.",
         "Os **monossílabos tônicos** terminados em a/as, e/es e o/os também são acentuados: já, gás, é, pés, pó, nós.",
         "O acento marca a pronúncia intensa desses monossílabos. **Pé** é monossílaba tônica."
-      ]
+      ],
+      "audio": "audio/portugues-12-10.mp3"
     },
     {
       "titulo": "Paroxítonas",
@@ -126,7 +137,8 @@ export const portugues12: Capitulo = {
         "Exemplos: álbum, tórax, jóquei, sótão, fóruns, prótons, dóceis, ímãs.",
         "Também são acentuadas as terminadas em **ditongo crescente**: régua, sérios, sábio.",
         "**Ditongo crescente** é uma semivogal (som fraco) com uma vogal (som forte) na mesma sílaba."
-      ]
+      ],
+      "audio": "audio/portugues-12-11.mp3"
     },
     {
       "titulo": "Proparoxítonas",
@@ -135,7 +147,8 @@ export const portugues12: Capitulo = {
         "**Todas** as proparoxítonas são acentuadas: fenômeno, fábrica, médico, perímetro.",
         "Outros exemplos: ângulo, péssimo, líquido, próximo, elástico, físico, câmera.",
         "Palavras como sol, mau, aqui e proximidade não levam acento."
-      ]
+      ],
+      "audio": "audio/portugues-12-12.mp3"
     },
     {
       "titulo": "Palavras com SC, SÇ e XC",
@@ -145,7 +158,8 @@ export const portugues12: Capitulo = {
         "**SC**, **SÇ** e **XC** são **dígrafos**: duas letras que representam um único som.",
         "Na separação silábica, essas letras ficam **separadas**: nas-cer, ex-ce-ção, ex-ces-so.",
         "Usamos **SC** antes de **e** e **i** (cresce, cresci) e **SÇ** antes de **a** e **o** (cresça, cresço)."
-      ]
+      ],
+      "audio": "audio/portugues-12-13.mp3"
     },
     {
       "titulo": "Propaganda ou anúncio publicitário?",
@@ -156,7 +170,8 @@ export const portugues12: Capitulo = {
         "Os dois textos usam **super-heróis**: uma mão com luva de herói e um pimentão com escudo.",
         "**Anúncio publicitário** é um texto **comercial**: divulga um **produto ou serviço** e incentiva o consumo.",
         "Exemplo: o \"Pimentão América\", que vende pimentão. Os dois querem **influenciar o comportamento** do público."
-      ]
+      ],
+      "audio": "audio/portugues-12-14.mp3"
     },
     {
       "titulo": "Como é um texto publicitário",
@@ -167,7 +182,8 @@ export const portugues12: Capitulo = {
         "Itens de um anúncio: o **slogan**, frase de impacto, a **descrição do produto** e a **imagem do produto**.",
         "É divulgado na internet, no rádio, na TV, em revistas, jornais e *outdoors*.",
         "No anúncio dos **milhos** que viram personagens, o produto é o milho e a empresa é a Hortifruti. O slogan é \"Aqui a natureza é a estrela\"."
-      ]
+      ],
+      "audio": "audio/portugues-12-15.mp3"
     },
     {
       "titulo": "Criando um anúncio publicitário",
@@ -176,7 +192,8 @@ export const portugues12: Capitulo = {
         "Depois, pensem em **cores e imagens** que combinem com o produto e escolham um **personagem**.",
         "Então, **planejem** o anúncio e criem no computador ou numa cartolina.",
         "Por fim, façam uma **exposição** para a comunidade escolar ver os anúncios da turma."
-      ]
+      ],
+      "audio": "audio/portugues-12-16.mp3"
     }
   ],
   "pares": [
