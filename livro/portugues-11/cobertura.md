@@ -32,9 +32,9 @@ Essas páginas não estão neste mapa; quando chegarem, entram aqui e no app.
 | 158 | At. 7d: com coragem → corajosamente | COBERTO | lacunas 7 |
 | 158 | At. 7e: com paciência → pacientemente | COBERTO | lacunas 8 |
 | 158 | At. 7f: com atenção → atentamente | COBERTO | lacunas 9 |
-| 158 | At. 8a: muito expressa intensidade | COBERTO | prova 5, grupos 3 |
+| 158 | At. 8a: muito expressa intensidade | COBERTO | quiz 26 (explicação), grupos 3 |
 | 158 | At. 8b: muito está ligado a apressada | COBERTO | prova 5 |
-| 158 | At. 8c: apressada é adjetivo | COBERTO | prova 5 (explicação), grupos 3 |
+| 158 | At. 8c: apressada é adjetivo | COBERTO | quiz 26, grupos 3 |
 | 159 | Regras: advérbio de intensidade + verbo (estudou muito/pouco) | COBERTO | grupos 3 |
 | 159 | Regras: + advérbio (canta muito bem/mal) | COBERTO | grupos 3, lacunas 17 |
 | 159 | Regras: + adjetivo (muito/pouco corajosa) | COBERTO | quiz 10, grupos 3 |
@@ -44,7 +44,7 @@ Essas páginas não estão neste mapa; quando chegarem, entram aqui e no app.
 | 159 | At. 9d: bastante cansada (adjetivo) | COBERTO | grupos 3 |
 | 159 | At. 9e: o mais interessante (adjetivo) | COBERTO | grupos 3 |
 | 159 | At. 9f: falou bem (verbo) | COBERTO | grupos 3 |
-| 160 | Ampliando: não repetir o com (com cuidado e coragem) | COBERTO | lacunas 10 a 12 |
+| 160 | Ampliando: não repetir o com (com cuidado e coragem) | COBERTO | quiz 25 |
 | 160 | Ampliando: não repetir o -mente (cuidadosa e corajosamente); repetição prejudica a fluidez | COBERTO | causas 4, prova 9 |
 | 160 | At. 10a: com suavidade e clareza | COBERTO | prova 9 |
 | 160 | At. 10b: com energia e alegria | COBERTO | lacunas 10 |
@@ -52,23 +52,25 @@ Essas páginas não estão neste mapa; quando chegarem, entram aqui e no app.
 | 160 | At. 10d: com educação e respeito | COBERTO | lacunas 11 |
 | 161 | At. 11a: bateu forte (advérbio) | COBERTO | prova 7, grupos 4 |
 | 161 | At. 11b: animal forte (adjetivo) | COBERTO | quiz 11, grupos 4 |
-| 161 | At. 11c: rápido demais (advérbio ligado a adjetivo) | COBERTO | lacunas 15 (tema 8) |
+| 161 | At. 11c: rápido demais (advérbio ligado a adjetivo) | COBERTO | lacunas 18 |
 | 161 | At. 11d: bem demais (advérbio ligado a advérbio) | COBERTO | lacunas 15 |
 | 161 | At. 12a: a locução adverbial da manchete (sem perceber) | COBERTO | prova 10 |
 | 161 | At. 12b: classificação da locução (de modo) | COBERTO | lacunas 13 |
-| 162 | A brincadeira é: advérbio ou locução adverbial (6 pares de frases) | COBERTO | grupos 1, quiz 19 |
+| 162 | A brincadeira é: advérbio ou locução adverbial (6 pares de frases) | COBERTO | grupos 1 e 5, quiz 19 |
 | 164 | Tirinha: onde e aonde | COBERTO | tema 10, quiz 20 |
 | 164 | At. 1a: onde e aonde são parecidas, mas não iguais | COBERTO | quiz 20 |
 | 164 | At. 1b: complete com a ou em (está em, vai a) | COBERTO | quiz 24 |
 | 165 | Regras: aonde com verbos de movimento | COBERTO | pares 11, lacunas 3, quiz 12, causas 1 |
 | 165 | Regras: onde com verbos sem movimento | COBERTO | pares 12, quiz 13, causas 2 |
 | 165 | Regras: dica do para onde | COBERTO | lacunas 4 |
+| 165 | Regras: exemplos "Aonde vocês estão me levando?" e "a cidade onde ele mora" | COBERTO | causas 7, grupos 2, quiz 28 |
 | 165 | At. 2a a 2g: complete com onde ou aonde | COBERTO | grupos 2, prova 8 |
 | 168 | At. 2: Você concorda com o autor? | FORA | opinião, sem resposta certa no livro |
 | 168 | At. 3: V ou F sobre poemas concretos (5 frases) | COBERTO | quiz 14 a 18 |
-| 168 | Box: características da poesia concreta | COBERTO | quiz 14 a 18, quem sou eu 9, pares 14 |
+| 168 | Box: características da poesia concreta | COBERTO | quiz 14, 16, 27, lacunas 19, quem sou eu 9, pares 14 |
 | 169 | Produzindo o texto: os passos para criar um poema concreto | COBERTO | linha (fase 3), causas 5 |
 | 169 | Criar o próprio poema concreto | FORA | passatempo/produção: o conteúdo está na linha e no quiz |
 | 171 | O que eu aprendi: poema concreto (definição) | COBERTO | pares 13, lacunas 16 |
 | 171 | O que eu aprendi: advérbios modificam verbo, adjetivo ou outro advérbio | COBERTO | quiz 22 |
+| 171 | O que eu aprendi: exemplos (caminha muito, muito rápido, muito corajosa) | COBERTO | quiz 29, quiz 30, quiz 10 |
 | 171 | O que eu aprendi: onde e aonde dependem do verbo de movimento | COBERTO | quiz 12, quiz 13 |

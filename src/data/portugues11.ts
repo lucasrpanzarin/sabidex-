@@ -2,12 +2,10 @@ import type { Capitulo } from "./tipos";
 
 // Conteúdo do livro de Português do 4º ano, p. 152–171 (advérbios, locuções adverbiais, onde e aonde, poema concreto).
 // Faltaram as fotos das páginas 156, 166, 167 e do começo da unidade: o Lucas pediu para montar assim mesmo (07/12/2026).
-// Na tela aparece "Construindo conhecimentos" no lugar de "Unidade" (campo rotulo; Lucas, 07/12/2026).
 // Transcrição em livro/portugues-11/paginas.md; de onde veio cada item em livro/portugues-11/fontes.md.
 export const portugues11: Capitulo = {
   "id": "portugues-11",
   "numero": 11,
-  "rotulo": "Construindo conhecimentos",
   "titulo": "Advérbios e poema concreto",
   "subtitulo": "advérbios, locuções adverbiais, onde e aonde",
   "materia": "Português",
@@ -42,7 +40,7 @@ export const portugues11: Capitulo = {
         "Advérbios de **modo**: bem, mal, assim, depressa, devagar, felizmente, alegremente.",
         "Advérbios de **tempo**: hoje, ontem, amanhã, agora, cedo, tarde, antes, depois, sempre, logo, já.",
         "Advérbios de **intensidade**: muito, pouco, bastante, demais, mais, menos, tão.",
-        "Muitos advérbios de modo terminam em **-mente**, como alegremente e certamente."
+        "Muitos advérbios de modo terminam em **-mente**, como felizmente e alegremente."
       ]
     },
     {
@@ -128,8 +126,8 @@ export const portugues11: Capitulo = {
         "**Poema concreto** é um poema em que a forma e a organização do texto importam tanto quanto as palavras.",
         "Ele usa **linguagem verbal**, com palavras, e **não verbal**, com formas e desenhos. É uma **poesia visual**.",
         "Tem **efeitos gráficos, sonoros e semânticos**, isto é, de desenho, de som e de sentido, e **aspectos geométricos**.",
-        "No poema concreto, o **verso e a estrofe desaparecem**. Ele não precisa de rimas.",
-        "Os **temas são diversos**: não fala só de sentimentos, como o amor. E não conta uma história com início, meio e fim."
+        "No poema concreto, o **verso e a estrofe desaparecem**.",
+        "Os **temas são diversos**: o poema concreto não fala só de sentimentos, como o amor."
       ]
     },
     {
@@ -242,7 +240,7 @@ export const portugues11: Capitulo = {
     {
       "frase": "Em \"Elefantes não gostam de caçadores\", a palavra \"não\" indica dúvida.",
       "verdadeira": false,
-      "explicacao": "Não indica negação. Talvez e provavelmente é que indicam dúvida."
+      "explicacao": "A palavra \"não\" indica negação. Talvez e provavelmente é que indicam dúvida."
     },
     {
       "frase": "Advérbio é a palavra que modifica o sentido do verbo.",
@@ -320,9 +318,9 @@ export const portugues11: Capitulo = {
       "explicacao": "Isso! A forma importa tanto quanto as palavras."
     },
     {
-      "frase": "O poema concreto conta uma narrativa linear, com início, meio e fim.",
+      "frase": "Todo poema concreto precisa contar uma história com início, meio e fim.",
       "verdadeira": false,
-      "explicacao": "O poema concreto não conta uma história do começo ao fim."
+      "explicacao": "O que importa no poema concreto é a forma junto com as palavras, e os temas são diversos."
     },
     {
       "frase": "\"Depressa\" é advérbio e \"com pressa\" é locução adverbial.",
@@ -342,7 +340,7 @@ export const portugues11: Capitulo = {
     {
       "frase": "Advérbios modificam o sentido de um verbo, de um adjetivo ou de outro advérbio.",
       "verdadeira": true,
-      "explicacao": "Isso! É o que o livro ensina no fim da unidade."
+      "explicacao": "Isso! Estudou muito (verbo), muito bem (advérbio), muito corajosa (adjetivo)."
     },
     {
       "frase": "O poema \"Elefante-africano\" lembra a parlenda \"Um elefante incomoda muita gente\".",
@@ -353,6 +351,36 @@ export const portugues11: Capitulo = {
       "frase": "Quem está, está \"a\" algum lugar.",
       "verdadeira": false,
       "explicacao": "Quem está, está em algum lugar. Quem vai, vai a algum lugar."
+    },
+    {
+      "frase": "Em vez de \"com cuidado e com coragem\", podemos escrever \"com cuidado e coragem\".",
+      "verdadeira": true,
+      "explicacao": "Certo! Não precisa repetir o com."
+    },
+    {
+      "frase": "Em \"A garota, muito apressada\", a palavra \"apressada\" é um verbo.",
+      "verdadeira": false,
+      "explicacao": "Apressada é adjetivo, e o muito indica intensidade."
+    },
+    {
+      "frase": "O poema concreto tem efeitos gráficos, sonoros e semânticos e aspectos geométricos.",
+      "verdadeira": true,
+      "explicacao": "Isso! É uma poesia visual, de desenho, som e sentido."
+    },
+    {
+      "frase": "O certo é \"Não conheço a cidade aonde ele mora\".",
+      "verdadeira": false,
+      "explicacao": "Morar não é movimento: \"a cidade onde ele mora\"."
+    },
+    {
+      "frase": "Em \"Ela caminha muito rápido\", o \"muito\" se liga a \"rápido\".",
+      "verdadeira": true,
+      "explicacao": "Certo! Muito mostra o quanto ela caminha rápido."
+    },
+    {
+      "frase": "Em \"Ela é muito corajosa\", a palavra \"muito\" é um adjetivo.",
+      "verdadeira": false,
+      "explicacao": "Muito é advérbio de intensidade. Corajosa é que é adjetivo."
     }
   ],
   "prova": [
@@ -445,7 +473,7 @@ export const portugues11: Capitulo = {
       "explicacao": "Ir é verbo de movimento: dá para trocar por para onde."
     },
     {
-      "pergunta": "Qual é o jeito sem repetição de \"falava com suavidade e com clareza\"?",
+      "pergunta": "Qual é o jeito sem repetição de \"falava com suavidade e clareza\"?",
       "opcoes": [
         "falava suavemente e clara",
         "falava suave e claramente",
@@ -505,7 +533,7 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "Ele respondeu com tranquilidade. Ele respondeu ___.",
+      "frase": "Troque por um advérbio: Ele respondeu com tranquilidade. Ele respondeu ___.",
       "resposta": "tranquilamente",
       "distratores": [
         "tranquilo",
@@ -514,7 +542,7 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "Eles escolheram com sabedoria. Eles escolheram ___.",
+      "frase": "Troque por um advérbio: Eles escolheram com sabedoria. Eles escolheram ___.",
       "resposta": "sabiamente",
       "distratores": [
         "sábios",
@@ -523,7 +551,7 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "Nós lutamos com coragem. Nós lutamos ___.",
+      "frase": "Troque por um advérbio: Nós lutamos com coragem. Nós lutamos ___.",
       "resposta": "corajosamente",
       "distratores": [
         "corajosos",
@@ -532,7 +560,7 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "Ela explicou a lição com paciência. Ela explicou a lição ___.",
+      "frase": "Troque por um advérbio: Ela explicou a lição com paciência. Ela explicou a lição ___.",
       "resposta": "pacientemente",
       "distratores": [
         "paciente",
@@ -541,7 +569,7 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "Meu amigo fez a prova com atenção. Meu amigo fez a prova ___.",
+      "frase": "Troque por um advérbio: Meu amigo fez a prova com atenção. Meu amigo fez a prova ___.",
       "resposta": "atentamente",
       "distratores": [
         "atento",
@@ -550,30 +578,30 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "frase": "A criança anda com energia e alegria. A criança anda enérgica e ___.",
+      "frase": "Sem repetir o -mente: a criança anda enérgica e ___.",
       "resposta": "alegremente",
       "distratores": [
-        "alegre",
         "alegria",
-        "alegres"
+        "alegrias",
+        "alegrar"
       ]
     },
     {
-      "frase": "Júlia respondeu com educação e respeito. Júlia respondeu educada e ___.",
+      "frase": "Sem repetir o -mente: Júlia respondeu educada e ___.",
       "resposta": "respeitosamente",
       "distratores": [
-        "respeitosa",
         "respeito",
-        "respeitada"
+        "respeitar",
+        "respeitos"
       ]
     },
     {
-      "frase": "Ele dirigiu com atenção e cuidado. Ele dirigiu atenta e ___.",
+      "frase": "Sem repetir o -mente: ele dirigiu atenta e ___.",
       "resposta": "cuidadosamente",
       "distratores": [
-        "cuidadoso",
         "cuidado",
-        "cuidadosa"
+        "cuidar",
+        "cuidados"
       ]
     },
     {
@@ -619,6 +647,24 @@ export const portugues11: Capitulo = {
         "adjetivo",
         "verbo",
         "substantivo"
+      ]
+    },
+    {
+      "frase": "Em \"Nossa, você é rápido demais!\", a palavra \"demais\" se liga ao ___ rápido.",
+      "resposta": "adjetivo",
+      "distratores": [
+        "advérbio",
+        "verbo",
+        "substantivo"
+      ]
+    },
+    {
+      "frase": "O poema concreto é uma poesia ___: as palavras formam desenhos.",
+      "resposta": "visual",
+      "distratores": [
+        "rimada",
+        "narrativa",
+        "sentimental"
       ]
     }
   ],
@@ -737,7 +783,7 @@ export const portugues11: Capitulo = {
       "distratores": [
         "Parlenda",
         "Manchete",
-        "Tirinha"
+        "Poema com rimas"
       ]
     }
   ],
@@ -773,15 +819,17 @@ export const portugues11: Capitulo = {
           "itens": [
             "___ você mora?",
             "Você sabe ___ fica o museu?",
-            "O lugar ___ os amigos se encontraram"
+            "O lugar ___ os amigos se encontraram",
+            "Chutou a bola longe, ___ ninguém a viu."
           ]
         },
         {
           "nome": "Aonde",
           "itens": [
-            "___ você vai?",
+            "___ ela fosse, todos iam também.",
             "Você sabe ___ vamos depois da aula?",
-            "Perguntaram ___ ela iria."
+            "Perguntaram ___ ela iria.",
+            "___ vocês estão me levando?"
           ]
         }
       ]
@@ -808,6 +856,7 @@ export const portugues11: Capitulo = {
         {
           "nome": "Adjetivo",
           "itens": [
+            "A garota, MUITO apressada",
             "A menina, MUITO triste",
             "Mamãe estava BASTANTE cansada.",
             "O filme era o MAIS interessante."
@@ -830,6 +879,25 @@ export const portugues11: Capitulo = {
           "itens": [
             "O sinal bateu FORTE.",
             "O vento soprou FORTE."
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "Mais advérbios e locuções da brincadeira",
+      "grupos": [
+        {
+          "nome": "Advérbio",
+          "itens": [
+            "certamente",
+            "cuidadosamente"
+          ]
+        },
+        {
+          "nome": "Locução adverbial",
+          "itens": [
+            "com certeza",
+            "com cuidado"
           ]
         }
       ]
@@ -859,6 +927,10 @@ export const portugues11: Capitulo = {
     {
       "causa": "\"Com sabedoria\" tem duas palavras e a função de um advérbio.",
       "consequencia": "\"Com sabedoria\" é uma locução adverbial."
+    },
+    {
+      "causa": "Levar é um verbo de movimento: quem leva, leva a algum lugar.",
+      "consequencia": "Usamos aonde: \"Aonde vocês estão me levando?\""
     }
   ]
 };
