@@ -20,7 +20,7 @@ export const portugues12: Capitulo = {
         "Na **Leitura inicial**, uma manga com faixa preta de arte marcial está em cima de um morro.",
         "Em cima, a frase: \"A luta pela vida saudável está só começando.\" Embaixo, o nome: **Kung Fu Manga**.",
         "*Kung fu* é um estilo de arte marcial chinesa.",
-        "Esse texto é um **anúncio publicitário**. Ele não é sobre um filme: é de uma empresa que vende frutas e legumes, a **Hortifruti**.",
+        "Esse texto é um **anúncio publicitário**. Ele não é sobre um filme: é de uma empresa, a **Hortifruti**.",
         "O símbolo da empresa é uma **maçã**, que combina com o nome Hortifruti."
       ]
     },
@@ -28,7 +28,7 @@ export const portugues12: Capitulo = {
       "titulo": "Intertextualidade",
       "pontos": [
         "O anúncio da manga é parecido com o cartaz do filme **Kung Fu Panda**, de 2008.",
-        "Nos dois, um personagem em posição de luta fica num morro. As letras do nome são vermelhas e amarelas.",
+        "Nos dois, há um lutador em cima de um morro. As letras do nome são vermelhas e amarelas.",
         "Quando um texto usa histórias, personagens ou frases que já existem, acontece a **intertextualidade**.",
         "A intertextualidade pode ser **implícita**, isto é, escondida, ou **explícita**, isto é, bem clara.",
         "Anúncios, filmes e músicas usam muito a intertextualidade para chamar a atenção."
@@ -39,6 +39,7 @@ export const portugues12: Capitulo = {
       "pontos": [
         "A intertextualidade pode ser feita por meio de uma **paródia** ou de uma **paráfrase**.",
         "A **paródia** reformula um texto conhecido, usando **humor** e **ironia** para mudar o sentido original.",
+        "**Ironia** é dizer uma coisa querendo dizer outra, para brincar ou criticar.",
         "A **paráfrase** usa outras palavras para deixar mais clara a ideia do texto de origem.",
         "O \"Kung Fu Manga\" brinca com o filme do panda para falar de vida saudável."
       ]
@@ -55,7 +56,7 @@ export const portugues12: Capitulo = {
     {
       "titulo": "Interjeições",
       "pontos": [
-        "**Interjeição** é uma palavra ou expressão usada de maneira **espontânea** para mostrar uma emoção.",
+        "**Interjeição** é uma palavra ou expressão usada de maneira **espontânea**, isto é, que sai na hora, para mostrar uma emoção.",
         "Ela pode mostrar surpresa, admiração, saudação, apelo, alegria e outras emoções.",
         "Em geral, a frase com interjeição termina com **ponto de exclamação** (!).",
         "Exemplos do livro: Ah!, Oh!, Viva!, Coragem!, Obrigado!, Socorro!, Tomara!, Puxa!, Opa!, Alô!",
@@ -74,7 +75,7 @@ export const portugues12: Capitulo = {
     {
       "titulo": "Cada interjeição, uma emoção",
       "pontos": [
-        "Para **alegria** ou satisfação, como pedir para repetir um show: \"**Bis!**\" ou \"Viva!\".",
+        "Para **alegria** ou satisfação: \"**Viva!**\". Para pedir que repitam um show de que gostamos: \"**Bis!**\".",
         "Para **apelo**, como quando alguém cai e precisa de ajuda: \"**Socorro!**\".",
         "Para **saudação**, quando encontramos alguém: \"Oi!\", \"Olá!\", \"Salve!\".",
         "Para **aborrecimento**, como diante de uma comida de que não gostamos: \"Eca!\".",
@@ -139,7 +140,7 @@ export const portugues12: Capitulo = {
     {
       "titulo": "Palavras com SC, SÇ e XC",
       "pontos": [
-        "Num anúncio de esmaltes, aparece a personagem Riley, do filme **Divertida mente 2**, que está na **adolescência**.",
+        "Num anúncio de esmaltes aparecem as emoções do filme **Divertida mente 2**, cada uma de uma cor, como os esmaltes. No filme, a menina Riley está na **adolescência**.",
         "Em adolescência (a-do-les-cên-cia), o **S** não é pronunciado e fica separado do C na separação silábica.",
         "**SC**, **SÇ** e **XC** são **dígrafos**: duas letras que representam um único som.",
         "Na separação silábica, essas letras ficam **separadas**: nas-cer, ex-ce-ção, ex-ces-so.",
@@ -152,6 +153,7 @@ export const portugues12: Capitulo = {
         "Os textos publicitários podem ser de dois tipos: **propaganda** ou **anúncio publicitário**.",
         "**Propaganda** divulga uma **ideia ou uma causa**, para influenciar o comportamento de um público.",
         "Exemplo: \"O seu superpoder é ajudar quem precisa!\", de uma prefeitura, pedindo para as pessoas doarem sangue.",
+        "Os dois textos usam **super-heróis**: uma mão com luva de herói e um pimentão com escudo.",
         "**Anúncio publicitário** é um texto **comercial**: divulga um **produto ou serviço** e incentiva o consumo.",
         "Exemplo: o \"Pimentão América\", que vende pimentão. Os dois querem **influenciar o comportamento** do público."
       ]
@@ -159,11 +161,12 @@ export const portugues12: Capitulo = {
     {
       "titulo": "Como é um texto publicitário",
       "pontos": [
-        "Ele usa **linguagem apelativa**, com verbos que dão **comandos diretos**: \"**Seja** doador. **Salve** vidas!\"",
+        "Ele usa **linguagem apelativa**, que chama a pessoa a agir, com verbos de **comando direto**: \"**Seja** doador. **Salve** vidas!\"",
         "Outro exemplo: \"Não **fique** de fora. **Compre** já o seu!\"",
         "Usa **linguagem verbal** (palavras) e **não verbal** (imagens e cores) para atrair o consumidor.",
         "Itens de um anúncio: o **slogan**, frase de impacto, a **descrição do produto** e a **imagem do produto**.",
-        "É divulgado na internet, no rádio, na TV, em revistas, jornais e *outdoors*."
+        "É divulgado na internet, no rádio, na TV, em revistas, jornais e *outdoors*.",
+        "No anúncio dos **milhos** que viram personagens, o produto é o milho e a empresa é a Hortifruti. O slogan é \"Aqui a natureza é a estrela\"."
       ]
     },
     {
@@ -179,7 +182,7 @@ export const portugues12: Capitulo = {
   "pares": [
     {
       "palavra": "Interjeição",
-      "significado": "Palavra espontânea que mostra uma emoção"
+      "significado": "Palavra como Ufa!, Psiu! e Socorro!"
     },
     {
       "palavra": "Propaganda",
@@ -195,7 +198,7 @@ export const portugues12: Capitulo = {
     },
     {
       "palavra": "Intertextualidade",
-      "significado": "Um texto usa referências de outros textos"
+      "significado": "Conexão de um texto com outros que já existem"
     },
     {
       "palavra": "Paródia",
@@ -235,7 +238,7 @@ export const portugues12: Capitulo = {
     },
     {
       "palavra": "Ora!",
-      "significado": "Interjeição de irritação ou desapontamento"
+      "significado": "Interjeição de irritação, escrita sem h"
     },
     {
       "palavra": "Hora",
@@ -248,6 +251,10 @@ export const portugues12: Capitulo = {
     {
       "palavra": "Ditongo crescente",
       "significado": "Semivogal e vogal na mesma sílaba"
+    },
+    {
+      "palavra": "Kung fu",
+      "significado": "Estilo de arte marcial chinesa"
     }
   ],
   "linha": [
@@ -289,9 +296,9 @@ export const portugues12: Capitulo = {
   ],
   "quiz": [
     {
-      "frase": "O \"Kung Fu Manga\" é um anúncio publicitário de uma empresa de frutas e legumes.",
+      "frase": "O \"Kung Fu Manga\" é um anúncio publicitário da empresa Hortifruti.",
       "verdadeira": true,
-      "explicacao": "Isso! Ele é da Hortifruti, não de um filme."
+      "explicacao": "Isso! Ele lembra um filme, mas é um anúncio."
     },
     {
       "frase": "O \"Kung Fu Manga\" é o cartaz de um filme novo.",
@@ -299,7 +306,7 @@ export const portugues12: Capitulo = {
       "explicacao": "É um anúncio da Hortifruti que lembra o filme Kung Fu Panda."
     },
     {
-      "frase": "O símbolo da Hortifruti é uma maçã.",
+      "frase": "O símbolo da Hortifruti é uma maçã, que combina com o nome da empresa.",
       "verdadeira": true,
       "explicacao": "Certo! A maçã combina com o nome, que fala de frutas."
     },
@@ -329,7 +336,7 @@ export const portugues12: Capitulo = {
       "explicacao": "Isso! Como \"Aqui a natureza é a estrela\"."
     },
     {
-      "frase": "Interjeição é uma palavra usada de maneira espontânea para mostrar uma emoção.",
+      "frase": "Interjeição é uma palavra usada de maneira espontânea, isto é, na hora, para mostrar uma emoção.",
       "verdadeira": true,
       "explicacao": "Certo! Como Ufa!, Socorro! e Viva!"
     },
@@ -427,6 +434,76 @@ export const portugues12: Capitulo = {
       "frase": "A palavra \"sol\" não leva acento.",
       "verdadeira": true,
       "explicacao": "Certo! Sol, mau e aqui não levam acento."
+    },
+    {
+      "frase": "O anúncio da manga e o cartaz do Kung Fu Panda têm um lutador em cima de um morro.",
+      "verdadeira": true,
+      "explicacao": "Certo! Essa semelhança é a intertextualidade."
+    },
+    {
+      "frase": "O anúncio da manga quer incentivar uma vida saudável.",
+      "verdadeira": true,
+      "explicacao": "Isso! \"A luta pela vida saudável está só começando.\""
+    },
+    {
+      "frase": "No slogan \"Aqui a natureza é a estrela\", a fruta é a estrela, como uma estrela de cinema.",
+      "verdadeira": true,
+      "explicacao": "Certo! O slogan combina com o cartaz que imita um filme."
+    },
+    {
+      "frase": "Na intertextualidade explícita, a referência ao outro texto fica escondida.",
+      "verdadeira": false,
+      "explicacao": "Explícita é bem clara. Implícita é que fica escondida."
+    },
+    {
+      "frase": "As palavras pé, alguém, enxáguam e trabalhávamos têm acento agudo.",
+      "verdadeira": true,
+      "explicacao": "Isso! Todas têm o acento (´)."
+    },
+    {
+      "frase": "O acento circunflexo é o mais usado na língua portuguesa.",
+      "verdadeira": false,
+      "explicacao": "O mais usado é o acento agudo."
+    },
+    {
+      "frase": "Os monossílabos tônicos terminados em a, e e o nunca levam acento.",
+      "verdadeira": false,
+      "explicacao": "Eles levam acento: já, é, pó."
+    },
+    {
+      "frase": "Os textos \"O seu superpoder...\" e \"Pimentão América\" usam super-heróis.",
+      "verdadeira": true,
+      "explicacao": "Isso! Os dois fazem referência a heróis conhecidos."
+    },
+    {
+      "frase": "No anúncio dos milhos, o produto anunciado é a manga.",
+      "verdadeira": false,
+      "explicacao": "O produto é o milho. A manga é do outro anúncio."
+    },
+    {
+      "frase": "Propaganda e anúncio publicitário têm o mesmo objetivo: influenciar o comportamento do público.",
+      "verdadeira": true,
+      "explicacao": "Certo! Um divulga ideias, o outro produtos, mas os dois querem influenciar."
+    },
+    {
+      "frase": "Textos publicitários só aparecem na TV.",
+      "verdadeira": false,
+      "explicacao": "Aparecem na internet, no rádio, na TV, em revistas, jornais e outdoors."
+    },
+    {
+      "frase": "Sabiá, dominó e armazém levam acento porque são oxítonas.",
+      "verdadeira": true,
+      "explicacao": "Isso! Oxítonas em a, o e em são acentuadas."
+    },
+    {
+      "frase": "Táxi e vôlei são proparoxítonas.",
+      "verdadeira": false,
+      "explicacao": "São paroxítonas acentuadas: tá-xi, vô-lei."
+    },
+    {
+      "frase": "No anúncio de esmaltes, as emoções coloridas do filme combinam com as cores dos esmaltes.",
+      "verdadeira": true,
+      "explicacao": "Certo! É mais um anúncio que usa um filme conhecido."
     }
   ],
   "prova": [
@@ -467,7 +544,7 @@ export const portugues12: Capitulo = {
       "pergunta": "Que interjeição expressa apelo?",
       "opcoes": [
         "Ufa!",
-        "Bis!",
+        "Viva!",
         "Olá!",
         "Socorro!"
       ],
@@ -566,7 +643,7 @@ export const portugues12: Capitulo = {
       "distratores": [
         "hora",
         "horas",
-        "agora"
+        "um"
       ]
     },
     {
@@ -584,7 +661,7 @@ export const portugues12: Capitulo = {
       "distratores": [
         "Hora",
         "Horas",
-        "Hum"
+        "Um"
       ]
     },
     {
@@ -651,7 +728,7 @@ export const portugues12: Capitulo = {
       ]
     },
     {
-      "frase": "Usamos SC antes das vogais e e ___.",
+      "frase": "Usamos SC antes da vogal e e da vogal ___.",
       "resposta": "i",
       "distratores": [
         "a",
@@ -748,14 +825,230 @@ export const portugues12: Capitulo = {
         "propaganda",
         "sílaba tônica"
       ]
+    },
+    {
+      "frase": "Avô: — ___ Cadê meu celular?",
+      "resposta": "Ué!",
+      "distratores": [
+        "Ufa!",
+        "Tomara!",
+        "Muito obrigado!"
+      ]
+    },
+    {
+      "frase": "Avô: — Será que a vendedora guardou? Neto: — ___",
+      "resposta": "Tomara!",
+      "distratores": [
+        "Ué!",
+        "Ufa!",
+        "Olá!"
+      ]
+    },
+    {
+      "frase": "Na loja, o celular aparece. Neto: — ___ Que sorte!",
+      "resposta": "Ufa!",
+      "distratores": [
+        "Ué!",
+        "Xi!",
+        "Depressa!"
+      ]
+    },
+    {
+      "frase": "Avô: — ___ Vamos voltar lá!",
+      "resposta": "Depressa!",
+      "distratores": [
+        "Ufa!",
+        "Olá!",
+        "Muito obrigado!"
+      ]
+    },
+    {
+      "frase": "Separando as sílabas: fas-___-nan-te.",
+      "resposta": "ci",
+      "distratores": [
+        "sci",
+        "cin",
+        "si"
+      ]
+    },
+    {
+      "frase": "Separando as sílabas: ex-___-len-te.",
+      "resposta": "ce",
+      "distratores": [
+        "xce",
+        "exce",
+        "se"
+      ]
+    },
+    {
+      "frase": "Separando as sílabas: ex-___-so.",
+      "resposta": "ces",
+      "distratores": [
+        "xces",
+        "cess",
+        "se"
+      ]
+    },
+    {
+      "frase": "Separando as sílabas: ex-cep-___-o-nal.",
+      "resposta": "ci",
+      "distratores": [
+        "pci",
+        "cio",
+        "si"
+      ]
+    },
+    {
+      "frase": "O anúncio diz: \"A luta pela vida ___ está só começando.\"",
+      "resposta": "saudável",
+      "distratores": [
+        "difícil",
+        "longa",
+        "feliz"
+      ]
+    },
+    {
+      "frase": "A intertextualidade pode ser implícita, isto é, escondida, ou ___, isto é, bem clara.",
+      "resposta": "explícita",
+      "distratores": [
+        "apelativa",
+        "espontânea",
+        "comercial"
+      ]
+    },
+    {
+      "frase": "A interjeição ___ é bem gaúcha.",
+      "resposta": "Bah!",
+      "distratores": [
+        "Uai!",
+        "Oxente!",
+        "Opa!"
+      ]
+    },
+    {
+      "frase": "Para saudação, quando encontramos alguém: ___",
+      "resposta": "Olá!",
+      "distratores": [
+        "Socorro!",
+        "Eca!",
+        "Ufa!"
+      ]
+    },
+    {
+      "frase": "Diante de uma comida de que não gosta, a menina diz: ___",
+      "resposta": "Eca!",
+      "distratores": [
+        "Viva!",
+        "Olá!",
+        "Bis!"
+      ]
+    },
+    {
+      "frase": "Para mostrar alegria e satisfação: ___",
+      "resposta": "Viva!",
+      "distratores": [
+        "Socorro!",
+        "Eca!",
+        "Psiu!"
+      ]
+    },
+    {
+      "frase": "___... Essa história não me cheira bem.",
+      "resposta": "Hum",
+      "distratores": [
+        "Viva",
+        "Bis",
+        "Upa"
+      ]
+    },
+    {
+      "frase": "___, cuidado por onde anda!",
+      "resposta": "Opa",
+      "distratores": [
+        "Bis",
+        "Viva",
+        "Hum"
+      ]
+    },
+    {
+      "frase": "___, não! Vou me atrasar de novo!",
+      "resposta": "Ah",
+      "distratores": [
+        "Viva",
+        "Bis",
+        "Upa"
+      ]
+    },
+    {
+      "frase": "___, preste mais atenção!",
+      "resposta": "Ei",
+      "distratores": [
+        "Bis",
+        "Viva",
+        "Ufa"
+      ]
+    },
+    {
+      "frase": "Os monossílabos tônicos terminados em a/as, e/es e o/os são ___.",
+      "resposta": "acentuados",
+      "distratores": [
+        "separados",
+        "proparoxítonos",
+        "dígrafos"
+      ]
+    },
+    {
+      "frase": "Com acento, \"oxitona\" se escreve ___.",
+      "resposta": "oxítona",
+      "distratores": [
+        "oxitôna",
+        "óxitona",
+        "oxitoná"
+      ]
+    },
+    {
+      "frase": "Com acento, \"elastico\" se escreve ___.",
+      "resposta": "elástico",
+      "distratores": [
+        "elastíco",
+        "êlastico",
+        "elasticó"
+      ]
+    },
+    {
+      "frase": "Com acento, \"fisico\" se escreve ___.",
+      "resposta": "físico",
+      "distratores": [
+        "fisíco",
+        "fisicó",
+        "fîsico"
+      ]
+    },
+    {
+      "frase": "Com acento, \"ca\" (de \"vem cá\") se escreve ___.",
+      "resposta": "cá",
+      "distratores": [
+        "câ",
+        "cã",
+        "cà"
+      ]
+    },
+    {
+      "frase": "No anúncio dos milhos, o slogan é \"Aqui a natureza é a ___\".",
+      "resposta": "estrela",
+      "distratores": [
+        "rainha",
+        "campeã",
+        "dona"
+      ]
     }
   ],
   "quemSou": [
     {
       "resposta": "Propaganda",
       "pistas": [
-        "Quero mudar o comportamento de um público.",
-        "Não vendo produto: divulgo uma causa.",
+        "Divulgo uma ideia ou uma causa.",
+        "Não vendo produto nem serviço.",
         "\"Seja doador. Salve vidas!\" pode ser meu."
       ],
       "distratores": [
@@ -808,7 +1101,7 @@ export const portugues12: Capitulo = {
       "pistas": [
         "Apareço de maneira espontânea.",
         "Quase sempre venho com ponto de exclamação.",
-        "Ufa!, Psiu! e Socorro! são exemplos meus."
+        "Nossa!, Ufa!, Psiu! e Socorro! são exemplos meus."
       ],
       "distratores": [
         "Slogan",
@@ -866,6 +1159,19 @@ export const portugues12: Capitulo = {
         "Ditongo crescente",
         "Acento agudo",
         "Slogan"
+      ]
+    },
+    {
+      "resposta": "Descrição do produto",
+      "pistas": [
+        "Sou um texto verbal do anúncio.",
+        "Apresento informações técnicas.",
+        "Explico como é o produto anunciado."
+      ],
+      "distratores": [
+        "Slogan",
+        "Público-alvo",
+        "Interjeição"
       ]
     }
   ],
@@ -926,10 +1232,10 @@ export const portugues12: Capitulo = {
         {
           "nome": "Leva acento",
           "itens": [
-            "próximo",
-            "também",
-            "chá",
-            "câmera"
+            "proximo",
+            "tambem",
+            "cha",
+            "camera"
           ]
         },
         {
@@ -1007,17 +1313,39 @@ export const portugues12: Capitulo = {
         {
           "nome": "SC",
           "itens": [
-            "cresce",
-            "cresci",
-            "nascer"
+            "cres_e",
+            "cres_i",
+            "nas_er"
           ]
         },
         {
           "nome": "SÇ",
           "itens": [
-            "cresça",
-            "cresço",
-            "desça"
+            "cres_a",
+            "cres_o",
+            "des_a"
+          ]
+        }
+      ]
+    },
+    {
+      "pergunta": "Leva acento ou não leva? (mais palavras)",
+      "grupos": [
+        {
+          "nome": "Leva acento",
+          "itens": [
+            "ceu",
+            "forum",
+            "jacaranda",
+            "acola"
+          ]
+        },
+        {
+          "nome": "Não leva acento",
+          "itens": [
+            "sol",
+            "mau",
+            "aqui"
           ]
         }
       ]
@@ -1037,8 +1365,8 @@ export const portugues12: Capitulo = {
       "consequencia": "Separamos assim: nas-cer, ex-ce-ção."
     },
     {
-      "causa": "O verbo \"cresço\" tem a vogal o depois do S.",
-      "consequencia": "Usamos SÇ, e não SC."
+      "causa": "Em \"cres_o\", depois das duas letras vem a vogal o.",
+      "consequencia": "Usamos SÇ: cresço."
     },
     {
       "causa": "Hora e ora soam igual, mas têm significados distintos.",
