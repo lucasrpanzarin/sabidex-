@@ -897,7 +897,7 @@ export const portugues11: Capitulo = {
       ]
     },
     {
-      "pergunta": "Mais advérbios e locuções da brincadeira",
+      "pergunta": "Advérbio ou locução adverbial? (mais palavras)",
       "grupos": [
         {
           "nome": "Advérbio",

@@ -52,7 +52,7 @@ App de estudo gamificado para crianças de 9 a 11 anos (4º ano). A criança est
   1. **Ouvir os temas** (áudio com 3 vozes: Nina, Otto, Graziella; o app lembra os temas já ouvidos)
   2. **Jogo da memória** (ligar palavra e significado)
   3. **Linha do tempo** (pôr fatos em ordem)
-  4. **Quiz relâmpago** (verdadeiro ou falso, 60 segundos; o relógio para enquanto lê a explicação)
+  4. **Quiz relâmpago** (verdadeiro ou falso, 60 segundos, até 20 frases sorteadas por partida; o relógio para enquanto lê a explicação)
   5. **Prova do capítulo** (chefão, 10 questões, nota 7 passa)
 - **4 jogos extras** por mundo (abrem depois de ouvir os temas): Complete a frase, Quem sou eu?, Separe nos grupos, Por que aconteceu?
 - **Revisão do Ará**: as perguntas erradas voltam no dia seguinte; as certas voltam depois de alguns dias (repetição espaçada).
@@ -235,6 +235,7 @@ Ainda pendente: `sabidex.com` não está ligado na Cloudflare; Ciências (unidad
 
 ## 7. Registro de mudanças
 
+- **07/12/2026** · Revisão das telas de Português no app (as 2 unidades, todos os jogos, narração). **Quiz relâmpago: no máximo 20 frases por partida**, sorteadas a cada vez (são 60 s; Português tem 30 e 42 frases e não dava tempo de responder). Matérias com até 20 frases não mudam. Título de um "Separe nos grupos" da Unidade 11 ficou mais claro (Lucas pediu a revisão; o Claude corrigiu).
 - **07/12/2026** · **Narração de Português** (Unidades 11 e 12): 30 temas com a Nina e o Otto (25.110 letras no ElevenLabs). Quem escolheu a Graziella ouve a Nina. A voz agora não lê o "*" solto, nem o desenho do acento "(´)", e lê "a/as" como "a ou as" (Lucas).
 - **07/12/2026** · **Português, Unidade 12** (p. 174–200, de um PDF): 17 temas, jogo da memória (19 pares), "Passo a passo do anúncio", quiz (42), prova (10) e os 4 jogos extras, conferidos por um revisor separado (corrigido: o anúncio de esmaltes mostra a Alegria, não a Riley). Cobertura: 65 de 65 itens num jogo; 13 itens ficaram de fora (opinião, vida da criança, pesquisa fora do livro, indicação de filme e livro, pedaços ilegíveis na foto). Faltaram as p. 172–173 e 179; montada assim a pedido do Lucas, como a 11 (Lucas).
 - **07/12/2026** · **Português entrou no app**, a partir de um PDF com as p. 152–171 do livro: 13 temas, jogo da memória (14 pares), "Passo a passo do poema", quiz (30), prova (10) e os 4 jogos extras, conferidos por um revisor separado. Cobertura das páginas que chegaram: 67 de 67 itens num jogo; ficaram de fora "Você concorda com o autor?" (opinião) e criar o próprio poema. Faltaram as p. 156, 166, 167 e o começo da unidade; o Lucas pediu para montar com o contexto da matéria. A resposta da parlenda (p. 152, "Um elefante incomoda muita gente") não vem impressa no livro. O Lucas primeiro pediu que a unidade aparecesse como "Construindo conhecimentos" (o Claude avisou que é o nome de uma seção que se repete no livro); depois disse que é a **Unidade 11** e pediu para ficar "Unidade 11", igual às outras (Lucas).

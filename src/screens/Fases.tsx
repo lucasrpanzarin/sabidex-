@@ -413,10 +413,12 @@ function Linha({ cap }: { cap: Capitulo }) {
 
 /* ---------- Fase 4: quiz relâmpago ---------- */
 const TEMPO = 60;
+// Até 20 frases por partida (são 60 s): unidade com mais frases (Português tem 30 e 42) sorteia 20 a cada vez.
+const QUIZ_MAX = 20;
 function Quiz({ cap }: { cap: Capitulo }) {
   const { res, finalizar, limpar } = useFinalizar(cap, 'quiz');
   const [rodada, setRodada] = useState(0);
-  const lista = useMemo(() => embaralhar(cap.quiz), [cap, rodada]);
+  const lista = useMemo(() => embaralhar(cap.quiz).slice(0, QUIZ_MAX), [cap, rodada]);
   const [comecou, setComecou] = useState(false);
   const [i, setI] = useState(0);
   const [acertos, setAcertos] = useState(0);
