@@ -3,7 +3,7 @@
 
 import { Hono, type Context } from 'hono';
 import { capitulos, capitulosDe, conteudoPorId, conteudos, nomeUnidade } from '../data';
-import { EXTRA_INFO, FASES, POR_PACOTE, chave, chaveExtra, extrasDo, infoFase } from '../lib/jogo';
+import { FASES, infoExtra, POR_PACOTE, chave, chaveExtra, extrasDo, infoFase } from '../lib/jogo';
 import { resumirUso, type CapituloUso } from '../shared/uso';
 import { idEvolucao, itemPorId, migrarFormas, podeEvoluir, premiosLivres, PRECO_EVOLUCAO, protegido, refCompra } from '../lib/loja';
 import { figurinhaPorId, idCarta, IDS_CARTAS } from '../lib/figurinhas';
@@ -1188,7 +1188,7 @@ const CAPITULOS_USO: CapituloUso[] = capitulos.map((c) => ({
   nome: `${c.materia} · ${nomeUnidade(c)}: ${c.titulo}`,
   itens: [
     ...FASES.map((f) => ({ chave: chave(c.id, f), nome: infoFase(f, c).titulo, nota: f === 'prova' ? c.id : chave(c.id, f) })),
-    ...extrasDo(c).map((x) => ({ chave: chaveExtra(c.id, x), nome: `${EXTRA_INFO[x].titulo} (extra)`, nota: chaveExtra(c.id, x) })),
+    ...extrasDo(c).map((x) => ({ chave: chaveExtra(c.id, x), nome: `${infoExtra(x, c).titulo} (extra)`, nota: chaveExtra(c.id, x) })),
   ],
 }));
 

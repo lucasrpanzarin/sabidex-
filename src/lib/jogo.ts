@@ -55,6 +55,12 @@ export const EXTRA_INFO: Record<Extra, { titulo: string; sub: string; xp: number
   grupos: { titulo: 'Separe nos grupos', sub: 'Cada coisa no seu lugar', xp: 40 },
   causas: { titulo: 'Por que aconteceu?', sub: 'Ligue a causa ao que aconteceu depois', xp: 40 },
 };
+/** Em Português, "causas" liga uma regra ao que ela explica (ex.: "Ir é verbo de movimento" → "Usamos aonde"): nada "aconteceu". */
+const CAUSAS_PORTUGUES = { titulo: 'Por que é assim?', sub: 'Ligue o motivo ao que ele explica' };
+export const ehRegra = (cap?: { materia?: string }) => cap?.materia === 'Português';
+export function infoExtra(x: Extra, cap?: { materia?: string }) {
+  return x === 'causas' && ehRegra(cap) ? { ...EXTRA_INFO[x], ...CAUSAS_PORTUGUES } : EXTRA_INFO[x];
+}
 export const chaveExtra = (cap: string, x: Extra) => `${cap}:extra-${x}`;
 
 /** Jogos extras que o capítulo tem material para montar. */

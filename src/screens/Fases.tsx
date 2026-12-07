@@ -347,10 +347,12 @@ function Memoria({ cap }: { cap: Capitulo }) {
 function Linha({ cap }: { cap: Capitulo }) {
   const { res, finalizar, limpar } = useFinalizar(cap, 'linha');
   const [rodada, setRodada] = useState(0);
-  // Etapas de um processo (nomeLinha): pega 5 seguidas, para não faltar uma no meio ("1º, 2º, 4º...").
+  // Etapas de um processo (nomeLinha): até 7 etapas vão todas; com mais, pega 5 seguidas, para não faltar uma no meio
+  // ("1º, 2º, 4º..."). Os lugares mostram o número de verdade da etapa ("3º lugar"), igual ao resultado.
   const eventos = useMemo(() => {
     if (!cap.nomeLinha) return embaralhar(cap.linha).slice(0, 5);
     const ord = [...cap.linha].sort((x, y) => x.ordem - y.ordem);
+    if (ord.length <= 7) return embaralhar(ord);
     const ini = Math.floor(Math.random() * Math.max(1, ord.length - 4));
     return embaralhar(ord.slice(ini, ini + 5));
   }, [cap, rodada]);
@@ -391,7 +393,7 @@ function Linha({ cap }: { cap: Capitulo }) {
           return (
             <li key={i} className={ev ? 'pop' : ''} style={{ position: 'relative', minHeight: 48, borderRadius: 14, padding: '8px 12px', background: ev ? (perdeu ? '#FFE4E6' : '#DCFCE7') : 'transparent', border: `1.5px ${ev ? `solid ${perdeu ? 'var(--red)' : '#22C55E'}` : 'dashed var(--line)'}` }}>
               <span aria-hidden="true" style={{ position: 'absolute', left: -35, top: 14, width: 18, height: 18, borderRadius: '50%', background: ev ? (perdeu ? 'var(--red)' : 'var(--green)') : 'var(--line)', border: '3px solid var(--bg)' }} />
-              {ev ? <>{perdeu && <span className="small" style={{ display: 'block', fontWeight: 800, color: 'var(--t-red)' }}>Errou. O certo era este:</span>}<span className="display" style={{ color: 'var(--t-yellow)', marginRight: 8 }}>{ev.ano}</span><span style={{ fontWeight: 700 }}>{ev.fato}</span></> : <span className="muted small">{i + 1}º lugar</span>}
+              {ev ? <>{perdeu && <span className="small" style={{ display: 'block', fontWeight: 800, color: 'var(--t-red)' }}>Errou. O certo era este:</span>}<span className="display" style={{ color: 'var(--t-yellow)', marginRight: 8 }}>{ev.ano}</span><span style={{ fontWeight: 700 }}>{ev.fato}</span></> : <span className="muted small">{cap.nomeLinha ? certa[i].ano : `${i + 1}º`} lugar</span>}
             </li>
           );
         })}

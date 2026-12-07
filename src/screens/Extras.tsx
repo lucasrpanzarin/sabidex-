@@ -4,7 +4,7 @@ import { Ara } from '../components/Ara';
 import { Icone } from '../components/Icone';
 import { capituloPorId } from '../data';
 import type { Capitulo } from '../data/tipos';
-import { EXTRA_INFO, notaDe, concluirExtra, embaralhar, extrasDo, extrasLiberados, type Extra, type Resultado } from '../lib/jogo';
+import { infoExtra, ehRegra, notaDe, concluirExtra, embaralhar, extrasDo, extrasLiberados, type Extra, type Resultado } from '../lib/jogo';
 import { aplicarMissoes } from '../lib/missoes';
 import { ir, voltarTela } from '../lib/rota';
 import { getEstado, setEstado } from '../lib/store';
@@ -19,8 +19,8 @@ function Topo({ cap, x, extra }: { cap: Capitulo; x: Extra; extra?: ReactNode })
         <button className="voltar voltar-topo" onClick={() => voltarTela('mundo', cap.id)}><Icone nome="voltar" tamanho={18} espessura={3} />Voltar</button>
         {extra}
       </div>
-      <h1 className="display h2">{EXTRA_INFO[x].titulo}</h1>
-      <div className="muted small">{EXTRA_INFO[x].sub}</div>
+      <h1 className="display h2">{infoExtra(x, cap).titulo}</h1>
+      <div className="muted small">{infoExtra(x, cap).sub}</div>
     </div>
   );
 }
@@ -234,7 +234,7 @@ function Grupos({ cap }: { cap: Capitulo }) {
           </div>
         ))}
       </div>
-      <p className="muted small" style={{ margin: 0, textAlign: 'center' }}>Toque no grupo certo para essa frase. Cada frase tem uma chance só!</p>
+      <p className="muted small" style={{ margin: 0, textAlign: 'center' }}>Toque no grupo certo. Cada uma tem uma chance só!</p>
       <ContaErros erros={erros} />
     </main>
   );
@@ -271,8 +271,10 @@ function Causas({ cap }: { cap: Capitulo }) {
   return (
     <main className="tela">
       <Topo cap={cap} x="causas" extra={<span className="pilula">{certos.size}/{pares.length}</span>} />
-      <p className="muted small" style={{ margin: 0 }}>Toque numa <strong style={{ color: 'var(--t-yellow)' }}>causa</strong> e depois no que aconteceu por causa dela. Cada causa tem uma chance só!</p>
-      <div className="eyebrow" style={{ color: 'var(--t-yellow)' }}>Causa</div>
+      {ehRegra(cap)
+        ? <p className="muted small" style={{ margin: 0 }}>Toque num <strong style={{ color: 'var(--t-yellow)' }}>motivo</strong> e depois no que ele explica. Cada motivo tem uma chance só!</p>
+        : <p className="muted small" style={{ margin: 0 }}>Toque numa <strong style={{ color: 'var(--t-yellow)' }}>causa</strong> e depois no que aconteceu por causa dela. Cada causa tem uma chance só!</p>}
+      <div className="eyebrow" style={{ color: 'var(--t-yellow)' }}>{ehRegra(cap) ? 'Motivo' : 'Causa'}</div>
       <div className="coluna" style={{ gap: 8 }}>
         {pares.map((p) => {
           if (certos.has(p.causa) || perdidos.has(p.causa)) return null;
@@ -284,7 +286,7 @@ function Causas({ cap }: { cap: Capitulo }) {
           );
         })}
       </div>
-      <div className="eyebrow" style={{ color: 'var(--t-cyan)', marginTop: 4 }}>O que aconteceu</div>
+      <div className="eyebrow" style={{ color: 'var(--t-cyan)', marginTop: 4 }}>{ehRegra(cap) ? 'O que ele explica' : 'O que aconteceu'}</div>
       <div className="coluna" style={{ gap: 8 }}>
         {efeitos.map((p) => {
           const ok = certos.has(p.causa), perdeu = perdidos.has(p.causa);
@@ -293,7 +295,7 @@ function Causas({ cap }: { cap: Capitulo }) {
               style={{ minHeight: 52, borderRadius: 16, padding: '8px 12px', textAlign: 'left', fontWeight: 700, fontSize: 15,
                 background: ok ? '#DCFCE7' : perdeu || errado === p.causa ? '#FFE4E6' : 'var(--surface)',
                 border: `3px solid ${ok ? '#22C55E' : perdeu || errado === p.causa ? 'var(--red)' : sel ? 'var(--line-2)' : 'var(--line)'}` }}>
-              {(ok || perdeu) && <span className="small" style={{ display: 'block', color: ok ? 'var(--t-yellow)' : 'var(--t-red)' }}>{perdeu ? 'Errou. A causa era: ' : ''}{p.causa} →</span>}
+              {(ok || perdeu) && <span className="small" style={{ display: 'block', color: ok ? 'var(--t-yellow)' : 'var(--t-red)' }}>{perdeu ? (ehRegra(cap) ? 'Errou. O motivo era: ' : 'Errou. A causa era: ') : ''}{p.causa} →</span>}
               {p.consequencia}
             </button>
           );

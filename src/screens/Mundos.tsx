@@ -1,7 +1,7 @@
 import { Icone } from '../components/Icone';
 import { Pacote } from '../components/Pacote';
 import { capituloPorId, nomeUnidade } from '../data';
-import { EXTRA_INFO, FASES, FASE_INFO, chave, chaveExtra, estrelasDe, estrelasDoMundo, extrasDo, extrasLiberados, hoje, infoFase, liberada } from '../lib/jogo';
+import { EXTRA_INFO, FASES, infoExtra, FASE_INFO, chave, chaveExtra, estrelasDe, estrelasDoMundo, extrasDo, extrasLiberados, hoje, infoFase, liberada } from '../lib/jogo';
 import { useConta, useEstudo } from '../lib/conta';
 import { diaMes, ordenarCapitulos, situacao } from '../lib/provas';
 import { ir, voltarTela } from '../lib/rota';
@@ -152,12 +152,12 @@ export function Mundo({ id }: { id: string }) {
                 <button key={x} disabled={!livre} onClick={() => ir('extra', cap.id, x)} className="painel"
                   style={{ textAlign: 'left', color: 'inherit', padding: 12, display: 'flex', flexDirection: 'column', gap: 4,
                     borderColor: feito ? '#22C55E' : livre ? 'var(--line-2)' : 'var(--line)', borderStyle: livre ? 'solid' : 'dashed', opacity: livre ? 1 : 0.6 }}
-                  aria-label={`${EXTRA_INFO[x].titulo}${feito ? `, completo${nx ? `, ${nx} de 3 estrelas` : ''}` : livre ? '' : ', bloqueado'}`}>
+                  aria-label={`${infoExtra(x, cap).titulo}${feito ? `, completo${nx ? `, ${nx} de 3 estrelas` : ''}` : livre ? '' : ', bloqueado'}`}>
                   <span className="linha" style={{ justifyContent: 'space-between', gap: 6, color: feito ? 'var(--t-green)' : livre ? 'var(--cyan-2)' : 'var(--muted)' }}>
                     <Icone nome={feito ? 'check' : livre ? 'play' : 'cadeado'} tamanho={20} cheio={!feito && livre} espessura={3} />
                     {nx > 0 && <EstrelasMini n={nx} tamanho={14} />}
                   </span>
-                  <span className="display" style={{ fontSize: 17 }}>{EXTRA_INFO[x].titulo}</span>
+                  <span className="display" style={{ fontSize: 17 }}>{infoExtra(x, cap).titulo}</span>
                   <span className="muted" style={{ fontSize: 12, fontWeight: 700 }}>+{EXTRA_INFO[x].xp} XP</span>
                 </button>
               );
