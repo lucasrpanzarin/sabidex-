@@ -36,7 +36,9 @@ function texto(t: { titulo: string; pontos: string[] }) {
     .replace(/\*\*/g, '').replace(/a\.C\./g, 'antes de Cristo').replace(/\bséculo 19\b/g, 'século dezenove')
     // Contas de Matemática: o sinal vira palavra para a voz ler certo.
     .replace(/\s*×\s*/g, ' vezes ').replace(/\s*÷\s*/g, ' dividido por ').replace(/\s+−\s+/g, ' menos ')
-    .replace(/\s+\+\s+/g, ' mais ').replace(/\s+=\s+/g, ' é igual a ').replace(/_{3}/g, 'um número');
+    .replace(/\s+\+\s+/g, ' mais ').replace(/\s+=\s+/g, ' é igual a ').replace(/_{3}/g, 'um número')
+    // Português: sem asterisco solto, sem o desenho do acento e "a/as" vira "a ou as".
+    .replace(/\*/g, '').replace(/\s*\([´^!]\)/g, '').replace(/(\p{L}+)\/(\p{L}+)/gu, '$1 ou $2');
 }
 
 async function falar(voz: Voz, frase: string, modelo: string, lingua = 'pt') {
