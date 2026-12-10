@@ -1,7 +1,7 @@
 # Matemática · Unidade 11 · [título ainda não visto: falta a página de abertura]
 
 Transcrição fiel das páginas do livro (4º ano). As respostas escritas a lápis pela criança no livro não foram copiadas.
-Lote 1: páginas 180 a 191; lote 2: páginas 192 a 203. Ainda faltam a abertura da unidade (provavelmente 178–179) e as páginas depois da 203.
+Lote 1: páginas 180 a 191; lote 2: 192 a 203; lote 3: 204 a 221 (fim da unidade). Não vieram as páginas de abertura (provavelmente 178–179); o Lucas pediu para seguir com o que temos.
 
 ## Página 180
 
@@ -492,3 +492,264 @@ Legenda: Vitória anunciando a previsão do tempo em Toronto, no Canadá.
 Perceba que, quanto menores as temperaturas, mais frio vai fazer.
 
 > A diferença entre as temperaturas máxima e mínima de uma região em determinado período é chamada de **variação de temperatura** ou **amplitude térmica**.
+
+<!-- Lote 3: páginas 204 a 221 -->
+
+## Página 204
+
+### Atividades do livro
+
+29. Leia novamente a fala das repórteres e responda às questões.
+    a) Qual é a temperatura máxima prevista para o Rio de Janeiro? E a mínima?
+    b) Qual é a temperatura máxima prevista para Toronto? E a mínima?
+    c) Em qual cidade está mais frio, no Rio de Janeiro ou em Toronto? Explique.
+    d) Qual é a variação de temperatura prevista para o Rio de Janeiro?
+    e) Qual é a diferença entre as temperaturas mínimas das duas cidades?
+    f) Qual é a diferença entre as temperaturas máximas das duas cidades?
+
+30. Talita fará uma viagem de 1 dia para São Paulo a trabalho e consultou a previsão do tempo. Observe.
+    > Temperatura máxima: 24 °C
+    > Temperatura mínima: 16 °C
+    Qual é a amplitude térmica prevista para São Paulo nesse dia?
+
+## Página 205
+
+## GRÁFICO DE TEMPERATURAS MÁXIMAS E MÍNIMAS
+
+Júlia está analisando as temperaturas máximas e mínimas da cidade onde trabalha para os próximos 5 dias, antes de anunciá-las na rádio.
+
+[IMAGEM: foto de uma moça lendo uma folha diante de um microfone de estúdio.]
+Legenda: Júlia lendo algumas informações em seu programa de rádio.
+
+As informações que Júlia está lendo estão dispostas em um gráfico de colunas. Observe.
+
+[IMAGEM: gráfico de colunas "Temperaturas máximas e mínimas". Eixo vertical "Temperatura em °C" (0 a 35, de 5 em 5); eixo horizontal "Dia da semana" (Segunda-feira a Sexta-feira). Colunas verdes = Temperatura máxima; colunas rosa = Temperatura mínima. Números escritos nas colunas que dá para ler: 23 (máxima de terça), 21 (máxima de quarta), 22 (máxima de quinta), 19 (máxima de sexta), 9 (mínima de segunda), 6 (mínima de quinta). A coluna verde de segunda é a mais alta (chega na linha do 25), mas o número dela [ILEGÍVEL]. Os números das mínimas de terça, quarta e sexta [ILEGÍVEL] (estão cobertos por um desenho a lápis ou não aparecem na foto).]
+Fonte: Pesquisa feita por Júlia.
+
+## Página 206
+
+31. Com base nas informações presentes no gráfico, responda.
+    a) Em qual dia a temperatura máxima foi mais alta? Qual foi essa temperatura?
+    b) Em qual dia a temperatura máxima foi mais baixa? Qual foi essa temperatura?
+    c) Em qual dia da semana a temperatura mínima foi mais elevada? Qual foi essa temperatura?
+    d) Em quais dias da semana a temperatura mínima foi mais baixa? Qual foi essa temperatura?
+    e) Qual é a diferença entre a temperatura mais alta e a temperatura mais baixa registrada nessa semana?
+    f) Em quais dias a amplitude térmica foi maior? Explique.
+    g) Em qual dia a amplitude térmica foi menor? Explique.
+
+> **SAIBA MAIS**
+> **LIVRO**
+> *O frio pode ser quente?*, de Jandira Masur. Editora Ática, 2019.
+> Nesse livro de rimas, a autora propõe que pensemos que tudo depende do nosso ponto de vista. Algo pode ser visto de mais de uma maneira, e o importante é considerarmos todos os modos possíveis.
+> [IMAGEM: capa vermelha do livro "O frio pode ser quente?", com crianças desenhadas.]
+
+## Página 207
+
+> **AMPLIANDO**
+> Pesquise a previsão das temperaturas máxima e mínima para os próximos cinco dias na cidade onde você mora e registre-as na tabela a seguir. Não deixe de anotar a fonte que você consultou para obter essas informações.
+>
+> | Dia | Temperatura máxima | Temperatura mínima |
+> |---|---|---|
+> | (5 linhas em branco) | | |
+>
+> Fonte: ______
+>
+> Agora, construa um gráfico de barras com o auxílio de uma planilha eletrônica para apresentar os dados de sua pesquisa. Para isso, siga estes passos:
+> - Construa uma planilha conforme o modelo a seguir.
+>   [IMAGEM: planilha com colunas A, B ("Temperatura máxima") e C ("Temperatura mínima") e linhas 2 a 6 com "Dia 1" a "Dia 5", vazias.]
+> - Na primeira coluna, em vez de você escrever Dia 1, Dia 2, Dia 3 etc., escreva os nomes dos dias da semana que você considerou em sua pesquisa, por exemplo: sábado, domingo, segunda-feira etc.
+
+## Página 208
+
+> - Na planilha, escreva as temperaturas máximas e mínimas que você encontrou, sem usar o símbolo °C, e selecione os dados inseridos. Observe o exemplo a seguir.
+>
+> | | Temperatura máxima | Temperatura mínima |
+> |---|---|---|
+> | Dia 1 | 29 | 22 |
+> | Dia 2 | 28 | 19 |
+> | Dia 3 | 27 | 20 |
+> | Dia 4 | 25 | 15 |
+> | Dia 5 | 21 | 16 |
+>
+> - Selecione o tipo de gráfico que você deseja usar. Para isso, vá até o menu **Inserir** e procure a opção **Gráfico de colunas ou de barras**. Clique nessa opção.
+>   [IMAGEM: menu "Gráficos" de uma planilha, com os botões "Gráficos recomendados" e "Gráfico dinâmico".]
+> - Serão abertas algumas opções de gráficos. Selecione a opção **Coluna 2D** e, dentro dessa opção, clique em **Coluna agrupada**.
+>   [IMAGEM: desenho de um gráfico de colunas agrupadas, roxas e azul-claras.]
+> - Após clicar na opção de gráfico, o programa criará o gráfico automaticamente usando os dados selecionados. O gráfico obtido será semelhante ao apresentado a seguir.
+
+## Página 209
+
+> [IMAGEM: gráfico de colunas "Título do gráfico" com Dia 1 a Dia 5; colunas verdes = Temperatura máxima, rosa = Temperatura mínima (os dados da tabela da página 208).]
+>
+> - Para completar, você precisará inserir um título para o gráfico, títulos para os eixos e indicar a fonte das informações.
+> - Observe o exemplo a seguir.
+>   [IMAGEM: o mesmo gráfico com o título "Temperaturas máximas e mínimas na cidade", eixo vertical "Temperatura em °C", eixo horizontal "Dia", legenda e "Fonte: Empresa de meteorologia."]
+>
+> Analise o seu gráfico e responda:
+> - Para qual dia está prevista a temperatura mais baixa? Para qual dia está prevista a temperatura mais alta?
+> - Agora, compare seu gráfico e suas respostas com os dos colegas. As informações e as conclusões foram as mesmas?
+
+## Página 210
+
+> **FAMÍLIA E ESCOLA**
+> Em casa, com seus familiares, escute e preste atenção à letra da música "Vai e vem das estações", do compositor Paulo Tatit. Depois, juntos, respondam às questões.
+> 1. Vocês já haviam escutado essa música antes?
+> 2. Qual é o tema principal da composição?
+> 3. Em qual estação as temperaturas são mais baixas? Em qual elas são mais altas?
+> 4. Quantas estações tem um ano?
+> 5. Qual é a duração aproximada de cada estação?
+> 6. Em que meses ocorrem as trocas de estação?
+
+> **CONHEÇA O COMPOSITOR**
+> **Paulo Tatit (1955-)** é um músico autodidata, cantor e compositor, além de arquiteto. Ele é um dos fundadores do grupo musical Palavra Cantada.
+> [IMAGEM: foto de um homem de óculos tocando violão num palco.]
+> Legenda: Paulo Tatit na premiação do 26º Grammy Latino, em Las Vegas, Estados Unidos. Fotografia de 2025.
+
+## Página 211
+
+# MÃOS À OBRA!
+
+1. Clara gravou um episódio de podcast.
+   [IMAGEM: foto de uma moça de fones de ouvido falando num microfone de estúdio.]
+   A gravação do episódio de podcast estava prevista para começar às 16 horas e 45 minutos, porém, houve um atraso de 20 minutos.
+   a) A que horas a gravação começou?
+   b) Sabendo que a gravação do episódio de podcast durou 1 hora e meia, a que horas ela terminou?
+
+2. Luís apresenta um programa de notícias no rádio. Ao longo do programa, ele precisa interromper a fala para anunciar as horas. Observe os horários que Luís anunciou em seu último programa e escreva de quanto em quanto tempo ele precisa anunciar as horas.
+   > 9 horas e 20 minutos
+   > 10 horas e 10 minutos
+   > 11 horas
+
+## Página 212
+
+3. O colunista de um *site* de notícias precisa redigir um texto de três páginas. Ele levou 20 minutos para escrever a primeira página. Se mantiver esse ritmo, ele precisará de quanto tempo a mais para concluir o texto?
+
+4. Observe duas jornalistas trabalhando em países diferentes ao mesmo tempo.
+   [IMAGEM: foto de uma repórter de blazer rosa com microfone.] Legenda: Domingo, 6h20min, São Paulo, Brasil.
+   [IMAGEM: foto de uma repórter de cabelo preso com microfone, numa rua.] Legenda: Domingo, 18h20min, Tóquio, Japão.
+
+   Perceba que os horários nas duas cidades são diferentes, ainda que as reportagens estejam sendo apresentadas no mesmo momento. Isso acontece porque os dois países estão em regiões diferentes do planeta. Por esse motivo, esses locais recebem a luz do sol em momentos diferentes. Assim, quando amanhece no Brasil, anoitece no Japão e vice-versa. Sabendo disso, responda:
+   a) De quantas horas é a diferença de horário entre o Brasil e o Japão?
+   b) Quando são 7h40min em São Paulo, que horas são em Tóquio?
+   c) Quando são 21h05min em Tóquio, que horas são em São Paulo?
+   d) Quando são 23h17min em São Paulo, que horas são em Tóquio?
+
+## Página 213
+
+5. Caíque usou o cronômetro no celular para analisar o tempo que demora para ler as mensagens dos fãs de um programa na rádio. O cronômetro já havia sido utilizado anteriormente, então, para essa gravação, ele não começou zerado. Quanto tempo Caíque levou para fazer essa leitura?
+   [IMAGEM: dois celulares. "Início": tela marcando 8:57:00. "Término": tela marcando 9:33:00.]
+
+6. Realize as conversões indicadas e marque com um X a alternativa correta em cada item.
+   a) 10 semanas em dias. ( ) 70 dias ( ) 10 dias ( ) 100 dias
+   b) 49 dias em semanas. ( ) 49 semanas ( ) 7 semanas ( ) 4 semanas
+   c) 6 dias em horas. ( ) 70 horas ( ) 6 horas ( ) 144 horas
+
+## Página 214
+
+7. Marina é gerente de redes sociais em um portal de notícias. Ela escreveu o trecho de uma reportagem de várias maneiras para, depois, decidir qual era a melhor e publicar esse trecho nas redes sociais desse portal.
+   A seguir, leia as maneiras como ela escreveu esse trecho da reportagem e marque com um X aquele que apresenta uma informação diferente dos demais.
+   ( ) O evento ocorreu ontem no Parque das Flores e teve duração de 190 minutos.
+   ( ) O evento ocorreu ontem no Parque das Flores e teve duração de mais de 3 horas.
+   ( ) O evento ocorreu ontem no Parque das Flores e teve duração de 3 horas e 10 minutos.
+   ( ) O evento ocorreu ontem no Parque das Flores e teve duração de 10 200 segundos.
+   Agora, explique sua escolha.
+
+8. Realize as conversões a seguir.
+   a) 420 segundos em minutos.
+   b) 5 minutos e meio em segundos.
+   c) 8 minutos e 10 segundos em segundos.
+   d) 400 segundos em minutos.
+   e) 6 960 segundos em minutos.
+
+## Página 215
+
+9. No quadro a seguir, observe outras maneiras de medir o tempo.
+
+| | |
+|---|---|
+| **Quinzena** | 15 dias |
+| **Bimestre** | 2 meses |
+| **Semestre** | 6 meses |
+| **Década** | 10 anos |
+| **Século** | 100 anos |
+| **Milênio** | 1 000 anos |
+
+   Agora, responda às questões.
+   a) Quantos dias correspondem a 4 quinzenas?
+   b) Quantos meses correspondem a 6 bimestres?
+   c) Quantos meses correspondem a meio semestre?
+   d) Quantos anos correspondem a 3 décadas e meia?
+   e) Quantos anos correspondem a 1 século e meio?
+   f) Quantos anos tem um décimo de milênio?
+   g) Quantos bimestres correspondem a 1 semestre?
+
+## Página 216
+
+10. Utilize uma calculadora para responder às questões.
+    a) Quantos segundos tem uma hora?
+    b) Quantos minutos tem um dia?
+    c) Quantos minutos tem um ano? Considere que um ano tem 365 dias.
+    d) Quantas horas tem um século? Considere que um ano tem 365 dias.
+    e) Quantos meses tem um milênio?
+    f) Quantos dias tem uma década? Considere que um ano tem 365 dias.
+
+11. Observe a ilustração a seguir e complete a frase.
+    [IMAGEM: desenho de uma apresentadora apontando para uma tela com um sol e "Temperatura máxima 26 °C" e um sol com nuvem e "Temperatura mínima 18 °C".]
+    Apresentadora: "A diferença entre a temperatura máxima e a temperatura mínima é de ______."
+
+## Página 217
+
+12. Um jornalista escreveu três manchetes para um *site* e selecionou três imagens para ilustrar cada uma delas. Porém, a pessoa responsável por publicar as manchetes não sabe qual imagem corresponde a cada manchete. Destaque os adesivos do **Material Complementar** e ajude-a, colando cada imagem abaixo da manchete correspondente.
+    a) As temperaturas mínima e máxima hoje são de 23 °C e 26 °C, respectivamente.
+    b) A temperatura chega hoje a 10 °C no Sul do país.
+    c) A temperatura média no litoral é de 35 °C.
+    [IMAGEM dos adesivos já colados na foto: em a), pai e filho caminhando num parque, de camiseta e bermuda; em b), uma família de gorro, cachecol e casaco; em c), um homem suado na frente de um ventilador.]
+
+13. No outono, a temperatura média de uma cidade é de 24 °C. No inverno, cai para 16 °C. Na primavera, sobe para 29 °C. Qual é a diferença entre a maior e a menor dessas temperaturas?
+
+## Página 218
+
+> **AMPLIANDO**
+> **Você sabe o que é aquecimento global?**
+> [IMAGEM: foto de fogo e fumaça numa área de árvores.]
+> Legenda: Incêndio em área de floresta na cidade de Goiânia, GO. Agosto, 2025.
+>
+> O aquecimento global é o aumento da temperatura do planeta provocado pelo efeito estufa, um fenômeno que ocorre quando o calor do sol acumula-se na superfície e na atmosfera da Terra e não consegue dispersar-se porque é retido por uma barreira formada por muitos gases poluentes, que agem como se fossem o vidro de uma estufa de plantas. [...]
+>
+> O aumento do calor faz crescer os desertos no planeta e provoca a morte de muitos animais e plantas. Os cientistas climáticos dizem que o aquecimento do planeta pode provocar muitas secas, falta de água potável e dificuldades na produção de alimentos. [...]
+>
+> Para combater o aquecimento do planeta é preciso diminuir a emissão de poluentes na atmosfera, as queimadas e o desmatamento das florestas. [...]
+>
+> VOCÊ sabe o que é aquecimento global? *Turminha do MPF*, [s.d.]. Disponível em: https://turminha.mpf.mp.br/explore/meio-ambiente/poluicao-e-aquecimento-global. Acesso em: 22 nov. 2025.
+
+## Página 219
+
+1. De acordo com o texto da página anterior, pinte de azul as causas do aquecimento global, e de vermelho, as consequências.
+   [9 quadrinhos: "Desmatamento de florestas", "Secas", "Emissão de poluentes na atmosfera", "Falta de água potável", "Morte de animais e plantas", "Crescimento de desertos", "Efeito estufa", "Dificuldades na produção de alimentos", "Queimadas".]
+
+2. De acordo com pesquisa feita pela Administração Oceânica e Atmosférica Nacional dos Estados Unidos (NOAA), em conjunto com a Agência Espacial dos Estados Unidos (Nasa), a temperatura do planeta Terra vem aumentando ao longo dos anos. Essa pesquisa aponta que a temperatura global média no século XX foi de 13,9 °C, mas, em 2024, foi 1,29 °C maior do que a média do século anterior. Qual foi a temperatura média do planeta em 2024?
+
+## Página 220
+
+# O QUE EU APRENDI
+
+Nesta unidade você aprendeu:
+- a realizar operações e conversões com as unidades de medida de tempo;
+- que o tempo pode ser medido em diferentes unidades.
+
+Agora, encontre o nome de dez unidades de medida de tempo no diagrama a seguir.
+
+[IMAGEM: caça-palavras de letras. As 10 palavras escondidas são: SEGUNDO, MÊS, ANO, DIA, HORA, SEMANA, SÉCULO, QUINZENA, MINUTO e BIMESTRE.]
+
+Aprendeu também:
+- que a temperatura pode ser medida usando uma unidade chamada ______.
+- a resposta da charada da página 196: o tempo.
+
+## Página 221
+
+Agora, determine a amplitude térmica em cada caso.
+a) Temperatura máxima: 33 °C. Temperatura mínima: 14 °C. Amplitude térmica: ______
+b) Temperatura máxima: 26 °C. Temperatura mínima: 8 °C. Amplitude térmica: ______
+c) Temperatura máxima: 34 °C. Temperatura mínima: 7 °C. Amplitude térmica: ______
+d) Temperatura máxima: 32 °C. Temperatura mínima: 13 °C. Amplitude térmica: ______
+e) Temperatura máxima: 29 °C. Temperatura mínima: 17 °C. Amplitude térmica: ______
