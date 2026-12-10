@@ -36,12 +36,14 @@ describe('contas de Matemática', () => {
           expect(n).toBeGreaterThanOrEqual(0);
           expect(n).toBeLessThan(10000);
         }
-        if (ehFracao(c.resposta)) {
+        if (c.partes) expect(ehFracao(c.resposta)).toBe(true);
+        if (c.partes && ehFracao(c.resposta)) expect(c.resposta[0] + c.resposta[1]).toBeGreaterThan(0);
+        if (ehFracao(c.resposta) && !c.partes) {
           expect(c.resposta[1]).toBeGreaterThan(0);
           expect(c.resposta[0]).toBeLessThanOrEqual(c.resposta[1]);
         }
         expect(c.explicacao.length).toBeGreaterThan(10);
-        expect(c.explicacao).toContain(textoResposta(c.resposta));
+        expect(c.explicacao).toContain(textoResposta(c.resposta, false, c.partes));
         expect(confere(c, c.resposta)).toBe(true);
         if (c.visual?.tipo === 'barra' && ehFracao(c.resposta) && tipo !== 'fracao-resto') expect(c.resposta).toEqual([c.visual.pintadas, c.visual.partes]);
         if (c.visual?.tipo === 'reta' && ehFracao(c.resposta)) expect(c.resposta).toEqual([c.visual.marca, c.visual.partes]);

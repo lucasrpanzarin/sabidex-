@@ -1,6 +1,6 @@
 {
- "acao": "gerar",
- "capitulos": ["portugues-11", "portugues-12"],
+ "acao": "matematica",
+ "capitulos": ["matematica-11"],
  "vozes": [
   {"nome": "nina", "id": "GM2UA3fbsIaLHcswCDX9", "modelo": "eleven_v3"},
   {"nome": "otto", "id": "ycxdm1PRMs962FxyyuJ0", "modelo": "eleven_v3"}

@@ -11,6 +11,8 @@ describe('falaDaConta', () => {
     expect(falaDaConta('A conta fica assim: **? × 3 = 30**.')).toBe('A conta fica assim: um número vezes 3 é igual a 30.');
     expect(falaDaConta('25/100 = **25%**: vinte e cinco por cento.')).toBe('vinte e cinco centésimos é igual a 25 por cento: vinte e cinco por cento.');
     expect(falaDaConta('Ponho **4 kg** na direita.')).toBe('Ponho 4 quilos na direita.');
+    expect(falaDaConta('De **12h** a **15h50**.')).toBe('De 12 horas a 15 horas e 50 minutos.');
+    expect(falaDaConta('Às 1h05, fazia 31 °C.')).toBe('Às 1 hora e 5 minutos, fazia 31 graus Celsius.');
   });
   it('Graziella ouve a Nina na Matemática', () => {
     expect(vozDaMatematica('graziella')).toBe('nina');

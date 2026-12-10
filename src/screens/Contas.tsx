@@ -187,6 +187,8 @@ function Teclado({ valor, setValor, onConferir, pronto, onTrocar, virgula = fals
 
 /* ---------- Uma conta ---------- */
 
+const artigo = (u: string) => (u === 'hora' || u === 'semana' ? 'as' : 'os');
+
 /**
  * Mostra a conta, recebe a resposta digitada e (se `corrigirNaHora`) mostra o certo e a explicação.
  * Na prova, a correção fica para o fim, como nas provas de História.
@@ -195,19 +197,21 @@ export function Pergunta({ conta, corrigirNaHora = true, rotuloProxima, onRespos
   conta: Conta; corrigirNaHora?: boolean; rotuloProxima: string;
   onResposta: (ok: boolean, digitado: string, valor: Resposta) => void; onProxima: () => void;
 }) {
-  const fracao = ehFracao(conta.resposta);
+  // Duas partes lado a lado (horas e minutos, semanas e dias...): também são duas caixas, e a vazia vale 0.
+  const duas = conta.partes;
+  const fracao = ehFracao(conta.resposta) && !duas;
   // Na fração, são duas caixas: numerador (0) em cima e denominador (1) embaixo.
   const [valores, setValores] = useState<[string, string]>(['', '']);
   const [ativa, setAtiva] = useState<0 | 1>(0);
   const [respondida, setRespondida] = useState<{ ok: boolean } | null>(null);
   // Com vírgula, "12," ainda não está pronto (falta o número depois da vírgula).
-  const pronto = fracao ? !!valores[0] && !!valores[1] : !!valores[0] && !valores[0].endsWith(',');
+  const pronto = duas ? !!valores[0] || !!valores[1] : fracao ? !!valores[0] && !!valores[1] : !!valores[0] && !valores[0].endsWith(',');
   const setValor = (v: string) => setValores((x) => (ativa === 0 ? [v, x[1]] : [x[0], v]));
   const conferir = () => {
     if (!pronto || respondida) return;
-    const digitado: Resposta = fracao ? [Number(valores[0]), Number(valores[1])] : Number(valores[0].replace(',', '.'));
+    const digitado: Resposta = fracao || duas ? [Number(valores[0] || 0), Number(valores[1] || 0)] : Number(valores[0].replace(',', '.'));
     const ok = confere(conta, digitado);
-    onResposta(ok, conta.decimal ? `${conta.reais ? 'R$ ' : ''}${valores[0]}` : textoResposta(digitado), digitado);
+    onResposta(ok, conta.decimal ? `${conta.reais ? 'R$ ' : ''}${valores[0]}` : textoResposta(digitado, false, duas), digitado);
     if (corrigirNaHora) setRespondida({ ok });
     else onProxima();
   };
@@ -235,13 +239,23 @@ export function Pergunta({ conta, corrigirNaHora = true, rotuloProxima, onRespos
       <div className="area-resposta">
         <div className="linha resposta-linha">
           <span className="muted small" id="rotulo-resposta" style={{ fontWeight: 800 }}>Sua resposta</span>
-          {fracao ? (
+          {duas ? (
+            <div className="resposta-duas" role="group" aria-labelledby="rotulo-resposta">
+              {caixaFracao(0, `${duas[0]}s`)}<span className="muted small">{duas[0]}s</span>
+              {caixaFracao(1, `${duas[1]}s`)}<span className="muted small">{duas[1]}s</span>
+            </div>
+          ) : fracao ? (
             <div className="resposta-fracao" role="group" aria-labelledby="rotulo-resposta">
               {caixaFracao(0, 'Numerador')}
               <span className="traco-fracao" aria-hidden="true" />
               {caixaFracao(1, 'Denominador')}
             </div>
           ) : caixaNumero}
+          {duas && !respondida && (
+            <span className="muted small dica-fracao" style={{ fontWeight: 700 }}>
+              {ativa === 0 ? `Escreva ${artigo(duas[0])} ${duas[0]}s. Depois toque na outra caixa.` : `Agora ${artigo(duas[1])} ${duas[1]}s.`}
+            </span>
+          )}
           {fracao && !respondida && (
             <span className="muted small dica-fracao" style={{ fontWeight: 700 }}>
               {ativa === 0 ? 'Escreva o numerador (em cima). Depois toque na caixa de baixo.' : 'Agora o denominador (embaixo).'}
@@ -258,7 +272,7 @@ export function Pergunta({ conta, corrigirNaHora = true, rotuloProxima, onRespos
           </div>
         ) : (
           <Teclado valor={valores[ativa]} setValor={setValor} onConferir={conferir} pronto={pronto}
-            onTrocar={fracao ? () => setAtiva((x) => (x === 0 ? 1 : 0)) : undefined} virgula={!!conta.decimal} />
+            onTrocar={fracao || duas ? () => setAtiva((x) => (x === 0 ? 1 : 0)) : undefined} virgula={!!conta.decimal} />
         )}
       </div>
     </>

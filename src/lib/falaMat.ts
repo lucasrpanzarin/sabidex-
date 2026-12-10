@@ -31,6 +31,11 @@ export function falaDaConta(t: string): string {
     .replace(/(do|o símbolo) %/g, (_, a) => (a === 'do' ? 'do símbolo de por cento' : 'o símbolo de por cento'))
     .replace(/(^|\s)%(?=\s)/g, '$1o símbolo de por cento')
     .replace(/(\d+)\s?%/g, '$1 por cento')
+    // Horários e temperaturas (unidade 11): 15h50 → "15 horas e 50 minutos"; 31 °C → "31 graus Celsius".
+    .replace(/\b(\d{1,2})h(\d{2})\b/g, (_, h, m) => `${h} ${h === '1' ? 'hora' : 'horas'} e ${Number(m)} ${m === '01' ? 'minuto' : 'minutos'}`)
+    .replace(/\b(\d{1,2})h\b/g, (_, h) => `${h} ${h === '1' ? 'hora' : 'horas'}`)
+    .replace(/(\d+)\s?°C/g, (_, n) => `${n} ${n === '1' ? 'grau' : 'graus'} Celsius`)
+    .replace(/\s*\(°C\)/g, '')
     .replace(/(\d+)\s?kg\b/g, (_, n) => `${n} ${n === '1' ? 'quilo' : 'quilos'}`)
     .replace(/(^|\s)\?(?=\s)/g, '$1um número')
     .replace(/\s*×\s*/g, ' vezes ').replace(/\s*÷\s*/g, ' dividido por ').replace(/\s+−\s+/g, ' menos ')
