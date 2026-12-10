@@ -1,7 +1,7 @@
 # Matemática · Unidade 11 · [título ainda não visto: falta a página de abertura]
 
 Transcrição fiel das páginas do livro (4º ano). As respostas escritas a lápis pela criança no livro não foram copiadas.
-Lote 1: páginas 180 a 191 (6 fotos, duas páginas por foto). Ainda faltam a abertura da unidade (provavelmente 178–179) e as páginas depois da 191.
+Lote 1: páginas 180 a 191; lote 2: páginas 192 a 203. Ainda faltam a abertura da unidade (provavelmente 178–179) e as páginas depois da 203.
 
 ## Página 180
 
@@ -250,3 +250,245 @@ Um jornalista está sempre atento aos acontecimentos bons e ruins e procura divu
 
 17. (Selo: conversa em grupo) Converse com os colegas e com o professor a respeito da questão a seguir e anote a conclusão à qual vocês chegaram.
     Se o jornalista tivesse escrito 163 minutos em vez de 2 horas e 43 minutos, a manchete chamaria mais a atenção do público ou menos?
+
+<!-- Lote 2: páginas 192 a 203 -->
+
+## Página 192
+
+### Atividades do livro
+
+18. Leia as manchetes a seguir e escreva o período indicado usando apenas a unidade de tempo **minuto**.
+    a) [IMAGEM: notícia numa tela de computador] "Todas as Unidades Básicas de Saúde (UBS) da cidade de Caucaia (Ceará) funcionarão neste sábado, por um período de 6 horas, em regime de plantão de vacinação."
+       [quadro para a conta]
+    b) [IMAGEM: notícia numa tela de computador] "A zona leste do município de Anápolis (Goiás) ficou sem abastecimento de água por 4 horas e 10 minutos."
+       [quadro para a conta]
+
+Observe uma manchete escrita utilizando minutos.
+
+[IMAGEM: notícia numa tela de computador] "Prefeitura oferece cursos de natação gratuitos com duração de 90 minutos."
+
+[IMAGEM: divisão armada no método da chave: 90 (colunas D e U) dividido por 60; embaixo do 90, "− 60"; resto "3 0", com uma seta para "Minutos"; quociente 1 (coluna U), com uma seta para "Quantidade de horas".]
+
+Note que o quociente representa a quantidade de horas, e o resto indica a quantidade de minutos.
+
+## Página 193
+
+19. Complete a frase a seguir.
+    Se uma hora corresponde a 60 minutos, então 90 minutos correspondem a ______ hora e ______ minutos.
+
+> Para converter uma unidade de medida de tempo de horas em minutos, devemos multiplicá-la por 60.
+> Para converter uma unidade de medida de tempo de minutos em horas, devemos dividi-la por 60.
+
+20. Leia as frases a seguir e converta os minutos em horas.
+    a) A festa de aniversário de Miguel durou 200 minutos.
+    b) O filme tem duração de 155 minutos.
+
+## CONVERSÃO ENTRE MINUTOS E SEGUNDOS
+
+Beatriz trabalha como repórter. Em um dia de trabalho, ela fez uma pesquisa de opinião com pessoas que estavam na rua.
+
+[IMAGEM: foto de uma repórter de cabelo comprido segurando um microfone e entrevistando duas pessoas na rua.]
+Legenda: Repórter entrevistando pessoas.
+
+Ao chegar à redação onde trabalha, Beatriz precisou registrar em um arquivo a duração de cada entrevista. Para fazer esse registro, ela usou a unidade de tempo **segundo**.
+
+Assim como a hora é formada por 60 minutos, o minuto é formado por 60 segundos.
+
+## Página 194
+
+21. Sabendo que a primeira entrevista que Beatriz fez durou 7 minutos e 15 segundos, qual foi o tempo que ela registrou no arquivo?
+    [quadro para a conta]
+    A primeira entrevista durou ______ segundos.
+
+22. Determine quantos segundos durou cada uma das entrevistas feitas por Beatriz.
+    a) Segunda entrevista: 3 minutos.
+    b) Terceira entrevista: 4 minutos e 20 segundos.
+
+Para converter um período em segundos para minutos, devemos dividir por 60. Observe a conversão de 435 segundos para minutos.
+
+[IMAGEM: divisão armada no método da chave: 435 (colunas C, D e U) dividido por 60; embaixo do 435, "− 420"; resto "0 1 5", com uma seta para "Segundos"; quociente 7 (coluna U), com uma seta para "Minutos".]
+
+Portanto, **435 segundos** é o mesmo que **7 minutos e 15 segundos**.
+
+> Para converter uma unidade de medida de tempo de minutos em segundos, devemos multiplicá-la por 60.
+> Para converter uma unidade de medida de tempo de segundos em minutos, devemos dividi-la por 60.
+
+## Página 195
+
+23. Observe a duração de outras entrevistas que Beatriz registrou no arquivo e apresente-as em minuto.
+    a) Quarta entrevista: 600 segundos.
+    b) Quinta entrevista: 210 segundos.
+
+> **A MATEMÁTICA NO DIA A DIA**
+>
+> Precisamos registrar datas e horários em muitas situações do cotidiano, como quando escrevemos em um diário, quando anotamos um compromisso na agenda ou quando registramos aulas no caderno da escola.
+>
+> Observe como podemos escrever a mesma data de diferentes maneiras.
+>
+> 15/03/2026
+> 15.03.2026
+> 15 de março de 2026
+>
+> Também é possível fazer isso com o horário. Observe como podemos escrever o mesmo horário de várias formas.
+>
+> 11h10
+> 11h10min
+> 11 horas e 10 minutos
+>
+> - Agora, escreva como preferir a data e o horário em que você está fazendo esta atividade.
+>   - Data: ______
+>   - Horário: ______
+
+## Página 196
+
+> **FAMÍLIA E ESCOLA**
+>
+> Tente responder à charada a seguir.
+> - O que é, o que é? Quando se perde, jamais se consegue recuperar.
+>   ______
+>
+> Leia a resposta na seção **O que eu aprendi** no fim desta unidade.
+> - Agora, proponha essa charada a algumas pessoas de sua família. Alguém conseguiu descobrir a resposta? Quem?
+> - Após responder à charada, pergunte às pessoas de sua família o que significa "perder tempo" para elas. Pergunte, também, qual é a melhor maneira de aproveitar o tempo com a família. Registre todos os depoimentos e o que você pensa sobre isso.
+> - Cole no quadro a seguir uma fotografia de um momento alegre que você viveu com sua família.
+>   [quadro em branco]
+>
+> Por fim, mostre a fotografia aos colegas e conte como foi esse momento.
+
+## Página 197
+
+## MEDIDA DE TEMPERATURA
+
+A **temperatura** é uma grandeza, assim como o tempo, a massa e o comprimento. Essa grandeza permite medir o quanto um corpo ou um ambiente está quente ou frio.
+
+O instrumento utilizado para medir a temperatura é o **termômetro**. Observe alguns exemplos de termômetro.
+
+[IMAGEM: foto, sobre fundo amarelo, de três termômetros lado a lado: um fino de vidro, um digital branco pequeno e um grande em forma de pistola, branco e roxo, com visor.]
+Legenda: Diferentes modelos de termômetro utilizados para medir a temperatura do corpo humano. Da esquerda para a direita temos um termômetro de álcool colorido, um termômetro digital e um termômetro infravermelho digital.
+
+[IMAGEM: foto de um termômetro de rua, num poste, com visor digital marcando 26°, árvores e céu ao fundo.]
+Legenda: Termômetro utilizado para medir a temperatura do ar.
+
+## Página 198
+
+A unidade de medida de temperatura que usamos no Brasil é o **grau Celsius**, que é representado pelo símbolo **°C**.
+
+Agora, observe novamente as imagens anteriores e responda à pergunta a seguir.
+
+### Atividades do livro
+
+24. Qual é a medida registrada no termômetro usado para medir a temperatura do ar?
+
+> **CONHEÇA O ASTRÔNOMO**
+>
+> Em 1742, o astrônomo sueco Anders Celsius (1701-1744) desenvolveu uma escala de temperatura que utilizava como referência duas temperaturas importantes:
+> - a **temperatura de fusão do gelo**, ou seja, a temperatura a que o gelo começa a derreter;
+> - a **temperatura de ebulição da** água, ou seja, a temperatura a que a água começa a ferver.
+>
+> A temperatura de fusão do gelo foi associada ao ponto zero da escala, e a temperatura de ebulição da água, ao ponto 100. Em seguida, essa escala foi dividida em 100 partes iguais, que foram chamadas de **graus Celsius** em homenagem ao seu criador. Com o tempo, essa escala se tornou padrão em grande parte do mundo, sendo adotada em estudos científicos, na indústria e no cotidiano das pessoas. Hoje, o grau Celsius é uma das unidades mais utilizadas para medir e comparar temperaturas em diferentes contextos.
+>
+> [IMAGEM: pintura de um homem de peruca branca e roupa escura com gola branca.]
+> Legenda: Retrato de Anders Celsius.
+
+## Página 199
+
+## A TEMPERATURA E O CORPO HUMANO
+
+Elisa é a jornalista âncora de um importante telejornal. Observe a notícia que ela está apresentando.
+
+[IMAGEM: foto de uma apresentadora de cabelo curto loiro, de blazer escuro, com um balão de fala:]
+Elisa: "Cresce o número de casos de febre amarela em nosso estado. As vacinas já estão disponíveis nos postos de saúde. Não deixe de se vacinar!"
+Legenda: Elisa apresentando o telejornal.
+
+> **Âncora:** jornalista responsável por apresentar um telejornal.
+
+A febre amarela é uma doença infecciosa causada por vírus. Os sintomas mais comuns dessa doença são: mal-estar, dor de cabeça, vômito, diarreia e febre acima de 38 °C.
+
+A temperatura do corpo humano considerada ideal varia entre 36 °C e 36,7 °C. Se, ao medir a temperatura corporal, uma pessoa aferir uma medida maior do que 37,8 °C, isso indica que ela está com febre.
+
+## Página 200
+
+### Atividades do livro
+
+25. Uma pessoa com temperatura corporal acima de 38 °C está com febre? Explique.
+
+> **+ AÇÃO** (selo: Educação socioemocional)
+> Você sabe o que a febre faz ao nosso corpo? Por que ela acontece? O que você costuma fazer quando está com febre para ficar mais confortável?
+
+> **AMPLIANDO**
+> Os tipos de termômetro mais populares são os clínicos, que podem ser analógicos ou digitais. Observe:
+> [IMAGEM: termômetro de vidro comprido, com escala de 35 a 42 e um traço amarelo dentro.]
+> Legenda: Termômetro clínico analógico.
+> [IMAGEM: termômetro digital branco e verde, com visor marcando 36.6.]
+> Legenda: Termômetro clínico digital.
+
+## A TEMPERATURA E O CLIMA
+
+Alguns termômetros são usados para medir a temperatura do ar. Esse tipo de medição é importante para que possamos conhecer o clima de uma região e fazer previsões que nos ajudam na preparação para períodos de frio, calor ou chuva.
+
+## COMPARAÇÃO DE TEMPERATURAS
+
+A temperatura média do ar no Brasil costuma variar entre 18 °C no inverno e 32 °C no verão, mas há dias e locais em que é possível registrar temperaturas menores do que 18 °C e maiores do que 32 °C. Quanto maior a temperatura, mais quente estará o clima e, quanto menor a temperatura, mais frio estará.
+
+## Página 201
+
+Considere a seguinte situação: Caio apresenta um telejornal, e uma de suas funções é transmitir aos telespectadores a previsão do tempo para os próximos dias.
+
+[IMAGEM: foto de um apresentador de terno azul e gravata, sentado numa bancada de telejornal.]
+Legenda: Caio apresentando o telejornal.
+
+Na última previsão do tempo anunciada por Caio, ele indicou as temperaturas máximas que algumas cidades do Brasil poderiam atingir. Observe a imagem utilizada para ilustrar a fala do jornalista.
+
+[IMAGEM: mapa do Brasil em verde, título "TEMPERATURA MÁXIMA EM ALGUMAS CAPITAIS BRASILEIRAS", com um símbolo de tempo (sol, nuvem ou chuva) perto de cada cidade:
+- Belém, no norte: máx. 32 °C (sol com nuvens);
+- Recife, no leste do Nordeste: máx. 30 °C (sol);
+- Porto Velho, no oeste: máx. 25 °C (nuvens com chuva);
+- Campo Grande, no centro-oeste: máx. 26 °C (sol);
+- Belo Horizonte, no sudeste: máx. 24 °C (sol com nuvens);
+- Curitiba, no sul: máx. 21 °C (sol com nuvens e chuva).]
+Fonte: elaborado para fins didáticos.
+
+## Página 202
+
+De acordo com a imagem, podemos observar, por exemplo, que a temperatura máxima poderia chegar aos vinte e seis graus Celsius em Campo Grande, no Mato Grosso do Sul.
+
+### Atividades do livro
+
+26. Observando o mapa anterior, responda:
+    a) Para qual cidade foi prevista a maior temperatura máxima? Que temperatura é essa?
+    b) Para qual cidade foi prevista a menor temperatura máxima? Que temperatura é essa?
+
+27. Complete as frases seguindo o modelo.
+    A previsão do tempo para os próximos dias indica uma temperatura máxima de vinte e quatro graus Celsius em Belo Horizonte (MG); de ______ em Recife (PE); de ______ em Porto Velho (RO); de trinta e dois graus Celsius em Belém (PA); de ______ em Campo Grande (MS) e de ______ em Curitiba (PR).
+
+28. Observe a tabela a seguir.
+
+| Cidade | Temperatura máxima | Temperatura mínima |
+|---|---|---|
+| Brasiléia (AC) | 30 °C | 23 °C |
+| Chapadinha (MA) | 34 °C | 24 °C |
+| Blumenau (SC) | 24 °C | 19 °C |
+
+Fonte: elaborado para fins didáticos.
+
+    De acordo com as informações observadas, responda:
+    a) Qual cidade apresenta a maior temperatura máxima?
+    b) Qual cidade apresenta a menor temperatura mínima?
+
+## Página 203
+
+## AMPLITUDE TÉRMICA
+
+Além da temperatura máxima, é interessante também observar a previsão da temperatura mínima para uma região. Assim, conseguimos ter noção do quanto a temperatura do ar poderá variar. Considere a situação a seguir: Sandra e Vitória são repórteres e estão anunciando a previsão do tempo em cidades diferentes.
+
+[IMAGEM: foto de uma repórter sorrindo, com microfone azul, à beira do mar.]
+Sandra: "A temperatura máxima prevista para hoje aqui no Rio de Janeiro é de 31 °C, e a mínima é de 25 °C."
+Legenda: Sandra anunciando a previsão do tempo no Rio de Janeiro, Brasil.
+
+[IMAGEM: foto de uma repórter de casaco e cachecol roxo, com microfone azul, com neve ao fundo.]
+Vitória: "A temperatura máxima prevista para hoje aqui em Toronto, no Canadá, é de 5 °C, e a mínima é de 2 °C."
+Legenda: Vitória anunciando a previsão do tempo em Toronto, no Canadá.
+
+Perceba que, quanto menores as temperaturas, mais frio vai fazer.
+
+> A diferença entre as temperaturas máxima e mínima de uma região em determinado período é chamada de **variação de temperatura** ou **amplitude térmica**.
