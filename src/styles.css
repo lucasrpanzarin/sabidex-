@@ -631,6 +631,7 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; }
 .resposta-fracao { gap: 3px; }
 .resposta-duas { display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
 .resposta-duas .caixa-fracao { min-width: 64px; }
+@media (max-width: 360px) { .resposta-duas { gap: 4px; } .resposta-duas .caixa-fracao { min-width: 50px; padding: 0 8px; } }
 
 .area-resposta { position: sticky; bottom: 0; z-index: 2; margin: auto -6px 0; padding: 10px 6px calc(6px + env(safe-area-inset-bottom, 0px)); background: var(--bg); display: flex; flex-direction: column; gap: 10px; border-top: 2px dashed var(--line); }
 .passo-rodape { position: sticky; bottom: 0; z-index: 2; gap: 10px; flex-wrap: nowrap; margin: auto -6px 0; padding: 10px 6px calc(6px + env(safe-area-inset-bottom, 0px)); background: var(--bg); border-top: 2px dashed var(--line); }

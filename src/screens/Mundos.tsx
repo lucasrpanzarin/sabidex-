@@ -168,7 +168,7 @@ export function Mundo({ id }: { id: string }) {
 
       <div className="painel-destaque linha" style={{ marginTop: 'auto' }}>
         <Pacote tamanho="mini" />
-        <div><div className="display" style={{ fontSize: 18 }}>Prêmios da unidade</div><div className="muted small">Pacote no jogo da memória, no quiz, nos jogos extras e um épico na prova</div></div>
+        <div><div className="display" style={{ fontSize: 18 }}>Prêmios da unidade</div><div className="muted small">{cap.matematica ? 'Pacote no treino de contas' : 'Pacote no jogo da memória'}, no quiz, nos jogos extras e um épico na prova</div></div>
       </div>
     </main>
   );

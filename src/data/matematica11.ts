@@ -427,7 +427,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Na previsão do Caio, a capital com a maior temperatura máxima (32 °C) era ___.",
+      "frase": "No mapa do Caio, as máximas eram: Belém 32 °C, Recife 30 °C, Curitiba 21 °C e Porto Velho 25 °C. A mais alta era em ___.",
       "resposta": "Belém",
       "distratores": [
         "Curitiba",
@@ -436,7 +436,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Na previsão do Caio, a capital com a menor temperatura máxima (21 °C) era ___.",
+      "frase": "No mapa do Caio, as máximas eram: Belém 32 °C, Recife 30 °C, Curitiba 21 °C e Campo Grande 26 °C. A mais baixa era em ___.",
       "resposta": "Curitiba",
       "distratores": [
         "Belém",
@@ -445,12 +445,12 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Na previsão do Caio, a máxima de Campo Grande (MS) seria de ___ °C.",
-      "resposta": "26",
+      "frase": "Na previsão do Caio, Campo Grande teria 26 °C e Porto Velho, 25 °C. A mais quente das duas seria ___.",
+      "resposta": "Campo Grande",
       "distratores": [
-        "25",
-        "21",
-        "32"
+        "Porto Velho",
+        "Curitiba",
+        "Recife"
       ]
     },
     {
@@ -472,7 +472,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Na tabela de Brasiléia, Chapadinha e Blumenau, a maior máxima (34 °C) era em ___.",
+      "frase": "Na tabela, as máximas eram: Brasiléia 30 °C, Chapadinha 34 °C e Blumenau 24 °C. A maior máxima era em ___.",
       "resposta": "Chapadinha",
       "distratores": [
         "Brasiléia",
@@ -481,7 +481,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Na tabela de Brasiléia, Chapadinha e Blumenau, a menor mínima (19 °C) era em ___.",
+      "frase": "Na tabela, as mínimas eram: Brasiléia 23 °C, Chapadinha 24 °C e Blumenau 19 °C. A menor mínima era em ___.",
       "resposta": "Blumenau",
       "distratores": [
         "Chapadinha",
@@ -490,7 +490,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "No gráfico de Júlia, a máxima mais baixa da semana foi na ___-feira: 19 °C.",
+      "frase": "No gráfico de Júlia, as máximas eram: terça 23 °C, quarta 21 °C, quinta 22 °C e sexta 19 °C. A mais baixa delas foi na ___-feira.",
       "resposta": "sexta",
       "distratores": [
         "terça",
@@ -526,7 +526,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Com a calculadora: 1 milênio tem ___ meses.",
+      "frase": "Com a calculadora: 1 milênio tem ___ meses (1 000 × 12).",
       "resposta": "12 000",
       "distratores": [
         "1 200",
@@ -535,7 +535,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Com a calculadora: 1 ano de 365 dias tem ___ minutos.",
+      "frase": "Com a calculadora: 1 ano de 365 dias tem ___ minutos (365 × 1 440).",
       "resposta": "525 600",
       "distratores": [
         "8 760",
@@ -544,7 +544,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Com a calculadora: 1 século tem ___ horas.",
+      "frase": "Com a calculadora: 1 século (100 anos de 365 dias) tem ___ horas (36 500 × 24).",
       "resposta": "876 000",
       "distratores": [
         "87 600",
@@ -589,7 +589,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Em Curitiba, a máxima de 21 °C se escreve vinte e ___ grau Celsius.",
+      "frase": "Em Curitiba, a máxima de 21 °C se escreve vinte e ___ graus Celsius.",
       "resposta": "um",
       "distratores": [
         "dois",
@@ -616,12 +616,12 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "No gráfico de Júlia, a coluna da máxima mais alta (perto do 25) era a da ___-feira.",
-      "resposta": "segunda",
+      "frase": "Num gráfico de colunas de temperaturas, a coluna mais ___ mostra a temperatura mais alta.",
+      "resposta": "alta",
       "distratores": [
-        "terça",
-        "quarta",
-        "sexta"
+        "baixa",
+        "fina",
+        "clara"
       ]
     },
     {
@@ -643,7 +643,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Na tabela de exemplo da planilha, a temperatura mais baixa (15 °C) estava prevista para o Dia ___.",
+      "frase": "Na planilha de exemplo, as mínimas eram: Dia 1 22, Dia 2 19, Dia 3 20, Dia 4 15 e Dia 5 16. A mais baixa foi no Dia ___.",
       "resposta": "4",
       "distratores": [
         "1",

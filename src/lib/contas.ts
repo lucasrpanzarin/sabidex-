@@ -610,7 +610,7 @@ const HM: [string, string] = ['hora', 'minuto'];
 function tempoIntervalo(r: Rng): Conta {
   const h1 = entre(r, 5, 14), m1 = um(r, [0, 0, 10, 15, 20, 30, 35, 40, 45, 50, 55]);
   const curto = r() < 0.2;
-  const t = curto ? um(r, [10, 15, 20, 25, 30, 35, 40, 45, 50]) : entre(r, 2, 8 * 12) * 5 + 55;
+  const t = curto ? um(r, [10, 15, 20, 25, 30, 35, 40, 45, 50]) : entre(r, 2, 6 * 12) * 5 + 55;
   const fim = h1 * 60 + m1 + t, h2 = Math.floor(fim / 60), m2 = fim % 60;
   const n = um(r, NOMES);
   const coisa = um(r, [`${n} começou a editar um vídeo`, `A reunião de ${n} começou`, `A gravação do podcast de ${n} começou`, `O telejornal começou a ser gravado`] as const);

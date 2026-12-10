@@ -70,6 +70,16 @@ describe('contas de Matemática', () => {
     expect(confere(c, [1, 0])).toBe(false);
   });
 
+  it('resposta em duas partes (horas e minutos): só vale o valor exato e escreve por extenso', () => {
+    const c: Conta = { tipo: 'x', enunciado: '', resposta: [2, 50], partes: ['hora', 'minuto'], explicacao: '' };
+    expect(confere(c, [2, 50])).toBe(true);
+    expect(confere(c, [2, 5])).toBe(false);
+    expect(confere(c, [1, 110])).toBe(false);
+    expect(textoCerto(c)).toBe('2 horas e 50 minutos');
+    expect(textoCerto({ ...c, resposta: [1, 0] })).toBe('1 hora');
+    expect(textoCerto({ ...c, resposta: [0, 1] })).toBe('1 minuto');
+  });
+
   it('número com vírgula: 12,5 = 12,50 e escreve como no livro', () => {
     const c: Conta = { tipo: 'x', enunciado: '', resposta: 12.5, decimal: true, explicacao: '' };
     expect(confere(c, 12.50)).toBe(true);

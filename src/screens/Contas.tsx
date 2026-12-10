@@ -503,6 +503,7 @@ export function FaseContas({ cap, fase }: { cap: Capitulo; fase: 'memoria' | 'li
               return (
                 <div key={k} className={`aviso ${certo ? 'aviso-ok' : 'aviso-erro'}`}>
                   <div className="display" style={{ fontSize: 16 }}>{k + 1}. <TextoMat t={c.enunciado + (c.sentenca ? ` ${c.sentenca}` : '')} /></div>
+                  {c.visual?.tipo === 'relogio' && <div style={{ display: 'grid', placeItems: 'center' }}><Relogio v={c.visual} /></div>}
                   {!certo && <div className="small" style={{ color: 'var(--t-red)' }}>Você digitou: <TextoMat t={respostas[k]?.texto ?? ''} /></div>}
                   <div className="small">Certa: <strong><TextoMat t={textoCerto(c)} /></strong></div>
                   <div className="small muted"><TextoMat t={c.explicacao} /></div>
