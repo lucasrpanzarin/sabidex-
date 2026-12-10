@@ -15,9 +15,9 @@ export const matematica11: Capitulo = {
   "linha": [],
   "quiz": [
     {
-      "frase": "O termômetro de rua da foto marcava 26 °C: lemos vinte e seis graus Celsius.",
-      "verdadeira": true,
-      "explicacao": "O símbolo °C quer dizer grau Celsius: 26 °C são vinte e seis graus Celsius."
+      "frase": "Na foto do livro, o termômetro de rua marcava 62 °C.",
+      "verdadeira": false,
+      "explicacao": "Ele marcava 26 °C: vinte e seis graus Celsius."
     },
     {
       "frase": "1 dia tem 12 horas.",
@@ -119,24 +119,24 @@ export const matematica11: Capitulo = {
     {
       "pergunta": "Qual é o instrumento usado para medir a temperatura?",
       "opcoes": [
-        "Relógio",
+        "Fita métrica",
+        "Balança",
         "Cronômetro",
-        "Calendário",
         "Termômetro"
       ],
       "certa": 3,
       "explicacao": "A temperatura é medida com o termômetro, que pode ser de álcool, digital ou infravermelho."
     },
     {
-      "pergunta": "Qual é a unidade de medida de temperatura que usamos no Brasil?",
+      "pergunta": "Qual é o símbolo do grau Celsius, a unidade de temperatura que usamos no Brasil?",
       "opcoes": [
-        "Quilograma",
-        "Segundo",
-        "Grau Celsius",
-        "Metro"
+        "C°",
+        "°G",
+        "°C",
+        "GC"
       ],
       "certa": 2,
-      "explicacao": "No Brasil usamos o grau Celsius, com o símbolo °C."
+      "explicacao": "O grau Celsius é representado pelo símbolo °C."
     },
     {
       "pergunta": "Quantos anos tem 1 século?",
@@ -187,8 +187,8 @@ export const matematica11: Capitulo = {
       "opcoes": [
         "36,0 °C",
         "37,8 °C",
-        "18,0 °C",
-        "32,0 °C"
+        "36,5 °C",
+        "36,7 °C"
       ],
       "certa": 1,
       "explicacao": "A temperatura ideal vai de 36 °C a 36,7 °C. Acima de 37,8 °C, é febre."
@@ -220,8 +220,8 @@ export const matematica11: Capitulo = {
       "opcoes": [
         "10 200 segundos",
         "Mais de 3 horas",
-        "3 h e 10 min",
-        "190 minutos"
+        "3 horas e 10 minutos",
+        "11 400 segundos"
       ],
       "certa": 0,
       "explicacao": "190 minutos = 3 horas e 10 minutos, mais de 3 horas. Em segundos: 190 × 60 = 11 400, e não 10 200."
@@ -268,9 +268,9 @@ export const matematica11: Capitulo = {
       "frase": "A temperatura é uma ___, assim como o tempo, a massa e o comprimento.",
       "resposta": "grandeza",
       "distratores": [
-        "doença",
-        "estação",
-        "manchete"
+        "unidade",
+        "instrumento",
+        "escala"
       ]
     },
     {
@@ -418,15 +418,6 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Com o tempo, a escala Celsius se tornou ___ em grande parte do mundo.",
-      "resposta": "padrão",
-      "distratores": [
-        "proibida",
-        "rara",
-        "esquecida"
-      ]
-    },
-    {
       "frase": "A temperatura média do ar no Brasil costuma variar entre 18 °C no ___ e 32 °C no verão.",
       "resposta": "inverno",
       "distratores": [
@@ -481,21 +472,21 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Na tabela, a cidade com a maior máxima (34 °C) era ___.",
+      "frase": "Na tabela de Brasiléia, Chapadinha e Blumenau, a maior máxima (34 °C) era em ___.",
       "resposta": "Chapadinha",
       "distratores": [
         "Brasiléia",
         "Blumenau",
-        "Curitiba"
+        "Belém"
       ]
     },
     {
-      "frase": "Na tabela, a cidade com a menor mínima (19 °C) era ___.",
+      "frase": "Na tabela de Brasiléia, Chapadinha e Blumenau, a menor mínima (19 °C) era em ___.",
       "resposta": "Blumenau",
       "distratores": [
         "Chapadinha",
         "Brasiléia",
-        "Belém"
+        "Recife"
       ]
     },
     {
@@ -513,7 +504,7 @@ export const matematica11: Capitulo = {
       "distratores": [
         "Celsius",
         "Tatit",
-        "Atual"
+        "Silva"
       ]
     },
     {
@@ -571,7 +562,7 @@ export const matematica11: Capitulo = {
       ]
     },
     {
-      "frase": "Em 2024, a temperatura média do planeta foi 13,9 + 1,29 = ___ °C.",
+      "frase": "Pela pesquisa da NOAA e da Nasa, em 2024 a temperatura média do planeta foi 13,9 + 1,29 = ___ °C.",
       "resposta": "15,19",
       "distratores": [
         "14,19",
@@ -584,8 +575,80 @@ export const matematica11: Capitulo = {
       "resposta": "2024",
       "distratores": [
         "2026",
-        "1742",
+        "2022",
         "2025"
+      ]
+    },
+    {
+      "frase": "Em Campo Grande, a máxima de 26 °C se escreve vinte e ___ graus Celsius.",
+      "resposta": "seis",
+      "distratores": [
+        "cinco",
+        "um",
+        "dois"
+      ]
+    },
+    {
+      "frase": "Em Curitiba, a máxima de 21 °C se escreve vinte e ___ grau Celsius.",
+      "resposta": "um",
+      "distratores": [
+        "dois",
+        "seis",
+        "cinco"
+      ]
+    },
+    {
+      "frase": "Isabela fica 7 horas no trabalho, mas tira 1 hora de almoço: trabalha ___ horas por dia.",
+      "resposta": "6",
+      "distratores": [
+        "7",
+        "8",
+        "5"
+      ]
+    },
+    {
+      "frase": "Na situação da Isabela apareceram as unidades horas, minutos, dias e ___.",
+      "resposta": "semanas",
+      "distratores": [
+        "séculos",
+        "segundos",
+        "anos"
+      ]
+    },
+    {
+      "frase": "No gráfico de Júlia, a coluna da máxima mais alta (perto do 25) era a da ___-feira.",
+      "resposta": "segunda",
+      "distratores": [
+        "terça",
+        "quarta",
+        "sexta"
+      ]
+    },
+    {
+      "frase": "Na planilha, escolhemos Coluna 2D e, dentro dela, Coluna ___.",
+      "resposta": "agrupada",
+      "distratores": [
+        "separada",
+        "colorida",
+        "dupla"
+      ]
+    },
+    {
+      "frase": "Para completar o gráfico, inserimos um título, os títulos dos eixos e a ___ das informações.",
+      "resposta": "fonte",
+      "distratores": [
+        "cor",
+        "data",
+        "letra"
+      ]
+    },
+    {
+      "frase": "Na tabela de exemplo da planilha, a temperatura mais baixa (15 °C) estava prevista para o Dia ___.",
+      "resposta": "4",
+      "distratores": [
+        "1",
+        "3",
+        "5"
       ]
     }
   ],
@@ -606,7 +669,7 @@ export const matematica11: Capitulo = {
     {
       "resposta": "Anders Celsius",
       "pistas": [
-        "Fui um astrônomo sueco e vivi de 1701 a 1744.",
+        "Fui um astrônomo sueco, e minha escala virou padrão em grande parte do mundo.",
         "Em 1742, criei uma escala com o 0 no gelo derretendo e o 100 na água fervendo.",
         "A unidade grau Celsius tem o meu nome."
       ],
@@ -710,9 +773,9 @@ export const matematica11: Capitulo = {
     {
       "resposta": "Febre amarela",
       "pistas": [
-        "Há vacinas contra mim nos postos de saúde.",
         "Causo mal-estar, dor de cabeça, vômito, diarreia e febre acima de 38 °C.",
-        "Sou uma doença infecciosa causada por vírus."
+        "Elisa avisou no telejornal que meus casos estão crescendo e que há vacina.",
+        "Meu nome tem uma cor."
       ],
       "distratores": [
         "Gripe",
@@ -804,11 +867,10 @@ export const matematica11: Capitulo = {
       "pergunta": "Que imagem combina com a manchete?",
       "grupos": [
         {
-          "nome": "Calor: roupa leve, ventilador",
+          "nome": "Dia agradável: roupa leve no parque",
           "itens": [
             "Mínima de 23 °C e máxima de 26 °C",
-            "35 °C no litoral",
-            "Máxima de 32 °C em Belém"
+            "Máxima de 24 °C"
           ]
         },
         {
@@ -816,6 +878,13 @@ export const matematica11: Capitulo = {
           "itens": [
             "10 °C no Sul do país",
             "Mínima de 2 °C em Toronto"
+          ]
+        },
+        {
+          "nome": "Muito calor: ventilador",
+          "itens": [
+            "35 °C no litoral",
+            "Máxima de 34 °C em Chapadinha"
           ]
         }
       ]
@@ -860,6 +929,27 @@ export const matematica11: Capitulo = {
           ]
         }
       ]
+    },
+    {
+      "pergunta": "É uma data ou um horário?",
+      "grupos": [
+        {
+          "nome": "Data",
+          "itens": [
+            "15/03/2026",
+            "15.03.2026",
+            "15 de março de 2026"
+          ]
+        },
+        {
+          "nome": "Horário",
+          "itens": [
+            "11h10",
+            "11h10min",
+            "11 horas e 10 minutos"
+          ]
+        }
+      ]
     }
   ],
   "causas": [
@@ -869,11 +959,7 @@ export const matematica11: Capitulo = {
     },
     {
       "causa": "O aumento do calor no planeta",
-      "consequencia": "Os desertos crescem e muitos animais e plantas morrem"
-    },
-    {
-      "causa": "O aquecimento do planeta",
-      "consequencia": "Pode haver secas, falta de água potável e dificuldades na produção de alimentos"
+      "consequencia": "Crescem os desertos, faltam água e alimentos, e animais e plantas morrem"
     },
     {
       "causa": "Diminuir os poluentes, as queimadas e o desmatamento",
@@ -902,6 +988,10 @@ export const matematica11: Capitulo = {
     {
       "causa": "Medimos a temperatura do ar",
       "consequencia": "Conhecemos o clima e fazemos previsões de frio, calor ou chuva"
+    },
+    {
+      "causa": "O Brasil e o Japão recebem a luz do sol em momentos diferentes",
+      "consequencia": "Quando amanhece no Brasil, anoitece no Japão: os horários são diferentes"
     }
   ],
   "matematica": {
@@ -910,6 +1000,17 @@ export const matematica11: Capitulo = {
       "Relógio, calendário e temperaturas"
     ],
     "exemplos": [
+      {
+        "titulo": "Lendo o relógio",
+        "ideia": "No relógio de ponteiros, o ponteiro **menor** mostra as **horas** e o **maior** mostra os **minutos**: cada número vale **5 minutos**.",
+        "situacao": "O ponteiro menor passou do 3, e o maior está no 10. Que horário o relógio marca?",
+        "passos": [
+          "O ponteiro menor passou do **3**: são 3 horas.",
+          "O ponteiro maior está no **10**: 10 × 5 = **50 minutos**.",
+          "O relógio marca **3 horas e 50 minutos**. Quando o ponteiro maior dá uma volta inteira, passa **1 hora**."
+        ],
+        "treino": "ler-relogio"
+      },
       {
         "titulo": "Quanto tempo passou?",
         "ideia": "Para saber quanto tempo passou, contamos no relógio: primeiro as **horas cheias**, depois os **minutos** que sobram.",
@@ -952,7 +1053,7 @@ export const matematica11: Capitulo = {
           "Somamos os 43 minutos: 120 + 43 = **163 minutos**.",
           "Para voltar: 163 ÷ 60 = 2 e resto 43. O **quociente** são as horas e o **resto** são os minutos."
         ],
-        "treino": "minutos-horas"
+        "treino": "horas-minutos"
       },
       {
         "titulo": "Minutos e segundos",
@@ -963,7 +1064,7 @@ export const matematica11: Capitulo = {
           "Somamos os 15 segundos: 420 + 15 = **435 segundos**.",
           "Para voltar: 435 ÷ 60 = 7 e resto 15, ou seja, **7 minutos e 15 segundos**."
         ],
-        "treino": "segundos-minutos"
+        "treino": "minutos-segundos"
       },
       {
         "titulo": "Amplitude térmica",
@@ -979,6 +1080,7 @@ export const matematica11: Capitulo = {
     ],
     "treino": [
       "tempo-equivalencia",
+      "ler-relogio",
       "tempo-intervalo",
       "tempo-intervalo",
       "semanas-dias",
@@ -986,21 +1088,22 @@ export const matematica11: Capitulo = {
       "dias-horas",
       "horas-minutos",
       "minutos-horas",
-      "minutos-segundos",
       "amplitude-termica"
     ],
     "desafio": [
+      "ler-relogio",
       "tempo-horario",
-      "tempo-horario",
+      "tempo-a-cada",
       "fuso-horario",
       "tempo-ritmo",
+      "minutos-segundos",
       "segundos-minutos",
-      "periodos-tempo",
       "periodos-tempo",
       "amplitude-estacoes",
       "temperatura-diferenca"
     ],
     "prova": [
+      "ler-relogio",
       "tempo-intervalo",
       "tempo-horario",
       "semanas-dias",
@@ -1009,7 +1112,6 @@ export const matematica11: Capitulo = {
       "horas-minutos",
       "minutos-horas",
       "segundos-minutos",
-      "periodos-tempo",
       "amplitude-termica"
     ]
   }

@@ -15,6 +15,8 @@ export type Visual =
   | { tipo: 'reta'; partes: number; marca: number }
   /** Quadrado de 10 × 10 quadradinhos (a unidade), com os primeiros `pintadas` quadradinhos pintados (centésimos). */
   | { tipo: 'quadriculado'; pintadas: number }
+  /** Relógio de ponteiros marcando `h` horas e `m` minutos (h de 1 a 12). */
+  | { tipo: 'relogio'; h: number; m: number }
   /** Moedas e cédulas do real, em centavos (1, 5, 10, 25, 50 e 100 são moedas; 200 ou mais são cédulas). */
   | { tipo: 'moedas'; valores: number[] };
 
@@ -611,7 +613,7 @@ function tempoIntervalo(r: Rng): Conta {
   const t = curto ? um(r, [10, 15, 20, 25, 30, 35, 40, 45, 50]) : entre(r, 2, 8 * 12) * 5 + 55;
   const fim = h1 * 60 + m1 + t, h2 = Math.floor(fim / 60), m2 = fim % 60;
   const n = um(r, NOMES);
-  const coisa = um(r, [`${n} começou a editar um vídeo`, `A reunião de ${n} começou`, `${n} entrou no plantão`, `O telejornal começou a ser gravado`] as const);
+  const coisa = um(r, [`${n} começou a editar um vídeo`, `A reunião de ${n} começou`, `A gravação do podcast de ${n} começou`, `O telejornal começou a ser gravado`] as const);
   const enunciado = `${coisa} às ${hora(h1, m1)} e terminou às ${hora(h2, m2)}. Quanto tempo passou?`;
   if (t < 60) return { tipo: 'tempo-intervalo', enunciado, resposta: t, unidade: 'minutos',
     explicacao: m1 + t <= 60 ? `Das ${hora(h1, m1)} às ${hora(h2, m2)} passaram ${t} minutos.`
@@ -648,9 +650,34 @@ function tempoHorario(r: Rng): Conta {
     explicacao: `Voltamos ${a} minutos no relógio: ${hora(Math.floor(ini / 60), ini % 60)} − ${a} minutos = ${hora(Math.floor(s / 60), s % 60)}, ou seja, ${duasPartes(Math.floor(s / 60), s % 60, HM)}.` };
 }
 
+/** De quanto em quanto tempo (Luís anuncia as horas no rádio, p. 211 do livro). */
+function tempoACada(r: Rng): Conta {
+  const k = um(r, [15, 20, 25, 30, 40, 45, 50]), ini = entre(r, 7 * 12, 14 * 12) * 5;
+  const hs = [0, 1, 2].map((i) => ini + i * k).map((t) => hora(Math.floor(t / 60), t % 60));
+  return { tipo: 'tempo-a-cada', enunciado: `Luís anunciou as horas no rádio às ${hs[0]}, às ${hs[1]} e às ${hs[2]}. De quanto em quanto tempo ele anuncia as horas?`,
+    resposta: k, unidade: 'minutos',
+    explicacao: `Das ${hs[0]} às ${hs[1]} passaram ${k} minutos, e das ${hs[1]} às ${hs[2]}, também. Ele anuncia a cada ${k} minutos.` };
+}
+
+/** Ler o relógio de ponteiros: o menor mostra a hora e o maior, os minutos (cada número vale 5 minutos). */
+function lerRelogio(r: Rng): Conta {
+  const h = entre(r, 1, 12), m = entre(r, 0, 11) * 5;
+  const num = m / 5 || 12;
+  return { tipo: 'ler-relogio', enunciado: 'Que horário o relógio marca?', visual: { tipo: 'relogio', h, m }, resposta: [h, m], partes: HM,
+    explicacao: m
+      ? `O ponteiro menor passou do ${h}: ${h === 1 ? 'é 1 hora' : `são ${h} horas`}. O ponteiro maior está no ${num}, e cada número vale 5 minutos: ${num} × 5 = ${m}. ${h === 1 ? 'É' : 'São'} ${duasPartes(h, m, HM)}.`
+      : `O ponteiro maior está no 12 e o menor no ${h}: ${h === 1 ? 'é' : 'são'} ${duasPartes(h, m, HM)} em ponto.` };
+}
+
 /** Diferença de 12 horas entre São Paulo e Tóquio (p. 212 do livro). */
 function fusoHorario(r: Rng): Conta {
   const m = um(r, [0, 5, 10, 17, 20, 30, 40, 45, 50]);
+  if (r() < 0.25) {
+    const h = entre(r, 1, 11);
+    return { tipo: 'fuso-horario', enunciado: `No mesmo momento, uma repórter fala às ${hora(h, m)} em São Paulo e outra às ${hora(h + 12, m)} em Tóquio. Quantas horas de diferença há entre as duas cidades?`,
+      resposta: 12, unidade: 'horas',
+      explicacao: `Fazemos a diferença: ${h + 12} − ${h} = 12 horas. Os dois países recebem a luz do sol em momentos diferentes.` };
+  }
   if (r() < 0.5) {
     const h = entre(r, 1, 11);
     return { tipo: 'fuso-horario', enunciado: `Tóquio está 12 horas à frente de São Paulo. Quando são ${hora(h, m)} em São Paulo, que horas são em Tóquio?`,
@@ -690,8 +717,8 @@ function semanasDias(r: Rng): Conta {
 /** Dias em semanas: dividimos por 7. O quociente são as semanas e o resto são os dias. */
 function diasSemanas(r: Rng): Conta {
   const s = entre(r, 1, 10), d = r() < 0.25 ? 0 : entre(r, 1, 6), t = s * 7 + d;
-  if (!d) return { tipo: 'dias-semanas', enunciado: `${t} dias são quantas semanas?`, resposta: s, unidade: 'semanas',
-    explicacao: `Dividimos por 7: ${t} ÷ 7 = ${s}, sem resto. São ${s} semanas.` };
+  if (!d) return { tipo: 'dias-semanas', enunciado: `${t} dias são quantas semanas?`, resposta: s, unidade: s === 1 ? 'semana' : 'semanas',
+    explicacao: `Dividimos por 7: ${t} ÷ 7 = ${s}, sem resto. ${s === 1 ? 'É' : 'São'} ${nomeT(s, 'semana')}.` };
   return { tipo: 'dias-semanas', enunciado: `${t} dias são quantas semanas e quantos dias?`, resposta: [s, d], partes: ['semana', 'dia'],
     explicacao: `Dividimos por 7: ${t} ÷ 7 = ${s} e sobra ${d}. O quociente são as semanas e o resto são os dias: ${duasPartes(s, d, ['semana', 'dia'])}.` };
 }
@@ -702,7 +729,7 @@ function diasHoras(r: Rng): Conta {
   if (r() < 0.5) return { tipo: 'dias-horas', enunciado: `${nomeT(d, 'dia')} ${d === 1 ? 'tem' : 'têm'} quantas horas?`, resposta: d * 24, unidade: 'horas',
     explicacao: `Cada dia tem 24 horas: ${d} × 24 = ${d * 24} horas.` };
   return { tipo: 'dias-horas', enunciado: `${d * 24} horas são quantos dias?`, resposta: d, unidade: d === 1 ? 'dia' : 'dias',
-    explicacao: `Dividimos por 24: ${d * 24} ÷ 24 = ${d}. São ${nomeT(d, 'dia')}.` };
+    explicacao: `Dividimos por 24: ${d * 24} ÷ 24 = ${d}. ${d === 1 ? 'É' : 'São'} ${nomeT(d, 'dia')}.` };
 }
 
 /** Horas e minutos em minutos: multiplicamos as horas por 60 e somamos os minutos. */
@@ -718,7 +745,7 @@ function horasMinutos(r: Rng): Conta {
 function minutosHoras(r: Rng): Conta {
   const h = entre(r, 1, 5), m = r() < 0.2 ? 0 : entre(r, 1, 11) * 5, t = h * 60 + m;
   if (!m) return { tipo: 'minutos-horas', enunciado: `${t} minutos são quantas horas?`, resposta: h, unidade: h === 1 ? 'hora' : 'horas',
-    explicacao: `Dividimos por 60: ${t} ÷ 60 = ${h}, sem resto. São ${nomeT(h, 'hora')}.` };
+    explicacao: `Dividimos por 60: ${t} ÷ 60 = ${h}, sem resto. ${h === 1 ? 'É' : 'São'} ${nomeT(h, 'hora')}.` };
   const n = um(r, NOMES);
   return { tipo: 'minutos-horas', enunciado: `${n} treinou natação por ${t} minutos. Quantas horas e quantos minutos são?`, resposta: [h, m], partes: HM,
     explicacao: `Dividimos por 60: ${t} ÷ 60 = ${h} e sobram ${m}. O quociente são as horas e o resto são os minutos: ${durT(t)}.` };
@@ -727,16 +754,17 @@ function minutosHoras(r: Rng): Conta {
 /** Minutos e segundos em segundos: multiplicamos os minutos por 60 e somamos os segundos. */
 function minutosSegundos(r: Rng): Conta {
   const m = entre(r, 1, 9), s = r() < 0.2 ? 0 : entre(r, 1, 11) * 5, t = m * 60 + s;
-  const quanto = s ? `${nomeT(m, 'minuto')} e ${nomeT(s, 'segundo')}` : nomeT(m, 'minuto');
+  const quanto = s === 30 && r() < 0.5 ? `${m} ${m === 1 ? 'minuto e meio' : 'minutos e meio'}` : s ? `${nomeT(m, 'minuto')} e ${nomeT(s, 'segundo')}` : nomeT(m, 'minuto');
   return { tipo: 'minutos-segundos', enunciado: `A reportagem durou ${quanto}. Quantos segundos são?`, resposta: t, unidade: 'segundos',
     explicacao: s ? `Cada minuto tem 60 segundos: ${m} × 60 + ${s} = ${m * 60} + ${s} = ${t} segundos.` : `Cada minuto tem 60 segundos: ${m} × 60 = ${t} segundos.` };
 }
 
 /** Segundos em minutos: dividimos por 60. O quociente são os minutos e o resto são os segundos. */
 function segundosMinutos(r: Rng): Conta {
-  const m = entre(r, 1, 10), s = r() < 0.25 ? 0 : entre(r, 1, 11) * 5, t = m * 60 + s;
+  const grande = r() < 0.2;
+  const m = grande ? entre(r, 60, 130) : entre(r, 1, 10), s = grande || r() < 0.25 ? 0 : entre(r, 1, 11) * 5, t = m * 60 + s;
   if (!s) return { tipo: 'segundos-minutos', enunciado: `${t} segundos são quantos minutos?`, resposta: m, unidade: m === 1 ? 'minuto' : 'minutos',
-    explicacao: `Dividimos por 60: ${t} ÷ 60 = ${m}, sem resto. São ${nomeT(m, 'minuto')}.` };
+    explicacao: `Dividimos por 60: ${t} ÷ 60 = ${m}, sem resto. ${m === 1 ? 'É' : 'São'} ${nomeT(m, 'minuto')}.` };
   return { tipo: 'segundos-minutos', enunciado: `${t} segundos são quantos minutos e quantos segundos?`, resposta: [m, s], partes: ['minuto', 'segundo'],
     explicacao: `Dividimos por 60: ${t} ÷ 60 = ${m} e sobram ${s}. O quociente são os minutos e o resto são os segundos: ${duasPartes(m, s, ['minuto', 'segundo'])}.` };
 }
@@ -760,7 +788,7 @@ function periodosTempo(r: Rng): Conta {
     ['Meia década', 5, 'anos', '1 década = 10 anos: 10 ÷ 2 = 5 anos.'],
     ['Meio semestre', 3, 'meses', '1 semestre = 6 meses: 6 ÷ 2 = 3 meses.'],
   ] as const);
-  return { tipo: 'periodos-tempo', enunciado: `${fr} são quantos ${u}?`, resposta: v, unidade: u, explicacao: ex };
+  return { tipo: 'periodos-tempo', enunciado: `${fr} tem quantos ${u}?`, resposta: v, unidade: u, explicacao: ex };
 }
 
 /** Mesmo ritmo: quanto tempo a mais para terminar (o colunista da p. 212 do livro). */
@@ -772,35 +800,39 @@ function tempoRitmo(r: Rng): Conta {
     explicacao: `Faltam ${n} − 1 = ${n - 1} páginas, com ${m} minutos cada: ${n - 1} × ${m} = ${t} minutos.` };
 }
 
-const CIDADES = ['Belém', 'Recife', 'Porto Velho', 'Campo Grande', 'Belo Horizonte', 'Curitiba', 'São Paulo', 'Blumenau', 'Chapadinha', 'Brasiléia'];
-
 /** Amplitude térmica: a temperatura máxima menos a mínima. */
 function amplitudeTermica(r: Rng): Conta {
   const min = entre(r, 2, 24), max = min + entre(r, 3, Math.min(16, 36 - min));
-  const cidade = um(r, CIDADES);
-  return { tipo: 'amplitude-termica', enunciado: `Em ${cidade}, a temperatura máxima do dia foi ${max} °C e a mínima foi ${min} °C. Qual foi a amplitude térmica?`,
+  const quando = um(r, ['Hoje, numa cidade', 'Num dia de inverno, numa cidade', 'Na previsão do tempo de uma cidade', 'Num dia de verão, numa cidade'] as const);
+  return { tipo: 'amplitude-termica', enunciado: `${quando}, a temperatura máxima foi ${max} °C e a mínima foi ${min} °C. Qual foi a amplitude térmica?`,
     resposta: max - min, unidade: '°C',
     explicacao: `Amplitude térmica é a diferença entre a máxima e a mínima: ${max} − ${min} = ${max - min} °C.` };
 }
 
 /** Amplitude com várias temperaturas: achar a maior e a menor e fazer a diferença (p. 217 do livro). */
 function amplitudeEstacoes(r: Rng): Conta {
-  const v = [entre(r, 18, 26), entre(r, 10, 17), entre(r, 27, 35)];
-  const nomes = ['outono', 'inverno', 'primavera'];
-  const [mx, mn] = [Math.max(...v), Math.min(...v)];
-  return { tipo: 'amplitude-estacoes', enunciado: `Temperaturas de uma cidade: ${nomes.map((n, i) => `${n} ${v[i]} °C`).join(', ')}. Qual é a amplitude térmica entre elas?`,
+  const nomes = ['outono', 'inverno', 'primavera', 'verão'];
+  // O inverno é a mais fria; a mais quente muda (verão, primavera ou outono), para a criança procurar de verdade.
+  const quente = um(r, [0, 2, 3]);
+  const v = nomes.map((_, i) => (i === 1 ? entre(r, 8, 16) : i === quente ? entre(r, 29, 35) : entre(r, 18, 28)));
+  const usa = r() < 0.5 ? [0, 1, 2] : [0, 1, 2, 3];
+  const vs = usa.map((i) => v[i]);
+  const mx = Math.max(...vs), mn = Math.min(...vs);
+  const nMx = nomes[usa[vs.indexOf(mx)]], nMn = nomes[usa[vs.indexOf(mn)]];
+  return { tipo: 'amplitude-estacoes', enunciado: `Temperatura média de uma cidade: ${usa.map((i) => `${nomes[i]} ${v[i]} °C`).join(', ')}. Qual é a diferença entre a maior e a menor dessas temperaturas?`,
     resposta: mx - mn, unidade: '°C',
-    explicacao: `A maior é ${mx} °C (primavera) e a menor é ${mn} °C (inverno): ${mx} − ${mn} = ${mx - mn} °C.` };
+    explicacao: `A maior é ${mx} °C (${nMx}) e a menor é ${mn} °C (${nMn}): ${mx} − ${mn} = ${mx - mn} °C.` };
 }
 
 /** Comparar temperaturas de duas cidades: quantos graus uma está mais quente. */
 function temperaturaDiferenca(r: Rng): Conta {
-  const a = um(r, CIDADES);
-  let c = um(r, CIDADES); while (c === a) c = um(r, CIDADES);
-  const ta = entre(r, 22, 36), tb = ta - entre(r, 2, 12);
-  return { tipo: 'temperatura-diferenca', enunciado: `A máxima em ${a} foi ${ta} °C e em ${c}, ${tb} °C. Quantos graus ${a} estava mais quente?`,
+  // Como Sandra (Rio de Janeiro) e Vitória (Toronto): uma cidade quente e uma fria, comparando máximas ou mínimas.
+  const qual = um(r, ['máxima', 'mínima'] as const);
+  const ta = qual === 'máxima' ? entre(r, 24, 36) : entre(r, 18, 26);
+  const tb = qual === 'máxima' ? entre(r, 2, 20) : entre(r, 0, 12);
+  return { tipo: 'temperatura-diferenca', enunciado: `A temperatura ${qual} foi de ${ta} °C numa cidade do Brasil e de ${tb} °C numa cidade do Canadá. Qual é a diferença entre essas temperaturas?`,
     resposta: ta - tb, unidade: '°C',
-    explicacao: `Quanto maior a temperatura, mais quente. Fazemos a diferença: ${ta} − ${tb} = ${ta - tb} °C.` };
+    explicacao: `Fazemos a maior menos a menor: ${ta} − ${tb} = ${ta - tb} °C. Quanto menor a temperatura, mais frio: está mais frio no Canadá.` };
 }
 
 /** Todos os tipos de conta. A chave é o nome usado nos capítulos. */
@@ -858,6 +890,8 @@ export const GERADORES: Record<string, (r: Rng) => Conta> = {
   'segundos-minutos': segundosMinutos,
   'periodos-tempo': periodosTempo,
   'tempo-ritmo': tempoRitmo,
+  'tempo-a-cada': tempoACada,
+  'ler-relogio': lerRelogio,
   'amplitude-termica': amplitudeTermica,
   'amplitude-estacoes': amplitudeEstacoes,
   'temperatura-diferenca': temperaturaDiferenca,

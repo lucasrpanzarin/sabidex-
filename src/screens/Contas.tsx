@@ -120,8 +120,37 @@ function Moedas({ v }: { v: Extract<Visual, { tipo: 'moedas' }> }) {
   );
 }
 
+/** Relógio de ponteiros (como os da p. 182 a 185 do livro): o menor mostra a hora, o maior os minutos. */
+function Relogio({ v }: { v: Extract<Visual, { tipo: 'relogio' }> }) {
+  const ang = (graus: number, raio: number) => {
+    const a = ((graus - 90) * Math.PI) / 180;
+    return [60 + raio * Math.cos(a), 60 + raio * Math.sin(a)];
+  };
+  const [mx, my] = ang(v.m * 6, 40);
+  const [hx, hy] = ang((v.h % 12) * 30 + v.m * 0.5, 26);
+  return (
+    <figure className="relogio" role="img" aria-label="Relógio de ponteiros" style={{ margin: 0 }}>
+      <svg viewBox="0 0 120 120" width="150" height="150" aria-hidden="true">
+        <circle cx="60" cy="60" r="54" fill="#fff" stroke="var(--ink)" strokeWidth="4" />
+        {Array.from({ length: 60 }, (_, i) => {
+          const [x1, y1] = ang(i * 6, i % 5 ? 49 : 46), [x2, y2] = ang(i * 6, 52);
+          return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="var(--ink)" strokeWidth={i % 5 ? 1 : 2.5} />;
+        })}
+        {Array.from({ length: 12 }, (_, i) => {
+          const [x, y] = ang((i + 1) * 30, 36);
+          return <text key={i} x={x} y={y} textAnchor="middle" dominantBaseline="central" fontSize="10" fontWeight="800" fill="var(--ink)">{i + 1}</text>;
+        })}
+        <line x1="60" y1="60" x2={hx} y2={hy} stroke="var(--t-coral)" strokeWidth="6" strokeLinecap="round" />
+        <line x1="60" y1="60" x2={mx} y2={my} stroke="var(--ink)" strokeWidth="3.5" strokeLinecap="round" />
+        <circle cx="60" cy="60" r="4" fill="var(--ink)" />
+      </svg>
+    </figure>
+  );
+}
+
 function Desenho({ v }: { v?: Visual }) {
   if (!v) return null;
+  if (v.tipo === 'relogio') return <Relogio v={v} />;
   if (v.tipo === 'quadriculado') return <Quadriculado v={v} />;
   if (v.tipo === 'moedas') return <Moedas v={v} />;
   if (v.tipo === 'balanca') return <Balanca v={v} />;
@@ -251,17 +280,17 @@ export function Pergunta({ conta, corrigirNaHora = true, rotuloProxima, onRespos
               {caixaFracao(1, 'Denominador')}
             </div>
           ) : caixaNumero}
-          {duas && !respondida && (
-            <span className="muted small dica-fracao" style={{ fontWeight: 700 }}>
-              {ativa === 0 ? `Escreva ${artigo(duas[0])} ${duas[0]}s. Depois toque na outra caixa.` : `Agora ${artigo(duas[1])} ${duas[1]}s.`}
-            </span>
-          )}
           {fracao && !respondida && (
             <span className="muted small dica-fracao" style={{ fontWeight: 700 }}>
               {ativa === 0 ? 'Escreva o numerador (em cima). Depois toque na caixa de baixo.' : 'Agora o denominador (embaixo).'}
             </span>
           )}
         </div>
+        {duas && !respondida && (
+          <p className="muted small" style={{ fontWeight: 700, margin: '0 0 6px', textAlign: 'center' }}>
+            {ativa === 0 ? `Escreva ${artigo(duas[0])} ${duas[0]}s. Depois toque na outra caixa.` : `Agora ${artigo(duas[1])} ${duas[1]}s. Se não tiver, deixe vazio.`}
+          </p>
+        )}
         {respondida ? (
           <div className="coluna sobe" style={{ gap: 10 }}>
             <div className={`aviso ${respondida.ok ? 'aviso-ok' : 'aviso-erro'}`} role="status">
